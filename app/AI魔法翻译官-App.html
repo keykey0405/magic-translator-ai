@@ -617,6 +617,8 @@ body[data-tour="1"] .view.on{animation:none}
 }
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:13px}
 .gcard{
+  /* <button> 的 UA 默认 color:buttontext 是纯黑且不继承，暗色下会把卡片里的名词染黑 */
+  color:inherit;
   background:var(--card);border:2px solid var(--line);border-radius:20px;padding:17px;
   cursor:pointer;text-align:left;font-family:inherit;
   display:flex;flex-direction:column;gap:9px;
@@ -630,7 +632,7 @@ body[data-tour="1"] .view.on{animation:none}
   display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,var(--p1),var(--p2));
 }
 .gcard .gb svg{width:19px;height:19px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.gcard .gn{font-size:15px;font-weight:800;line-height:1.35}
+.gcard .gn{font-size:15px;font-weight:800;line-height:1.35;color:var(--ink)}
 .gcard .gc{font-size:12px;color:var(--muted);font-weight:700}
 .gcard .gd{font-size:13px;color:var(--ink2);line-height:1.65;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .gcard.marked{border-color:var(--okLine);background:linear-gradient(180deg,var(--card),var(--okBg))}

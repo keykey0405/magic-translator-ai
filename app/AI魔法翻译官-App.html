@@ -3535,7 +3535,52 @@ body[data-tour="1"] .view.on{animation:none}
     scene:"你看到 AI 生成的图片上带「AI」水印，就是按这个要求做的。",
     keys:["进阶","伦理"]
   },
-  ];
+    {
+    id:"turing-test", added:"2026-10-24", cat:"基础概念", en:"Turing Test", cn:"图灵测试", full:"Turing Test",
+    alias:["turing test","图灵测试","图灵测验","图灵"],
+    badge:"TT", icon:"person", level:"入门", tags:["经典"],
+    one:"隔着屏幕聊天，你分不清对面是人还是机器——它就过了。",
+    metaphor:"想象你在网上跟一个陌生人聊天，聊了半天也猜不出对面是真人还是程序。图灵测试就是这么个游戏：把人和机器都关在屏幕后面，让裁判随便问，问完还分不清谁是谁，这台机器就算「像人」了。",
+    scene:"你现在问 DeepSeek「你是人吗」，它说不是——不是它谦虚，是它背后有规矩。真让它放开聊，很多人头几句都分不出来。",
+    keys:["经典","判断标准","人机对话"]
+  },
+  {
+    id:"path-planning", added:"2026-10-24", cat:"原理算力", en:"Path Planning", cn:"路径规划", full:"Path Planning",
+    alias:["path planning","路径规划","寻路","探路","路线规划"],
+    badge:"PP", icon:"route", level:"进阶", tags:["算法"],
+    one:"从这儿到那儿怎么走最省事——让机器自己找路线。",
+    metaphor:"你要从教室去食堂，可以走近路但挤，也可以绕远但快。人凭感觉挑一条，机器得先把每条路拆成一格格，给每格标上「走这一步要花多少」，再比出总和最小的那条。扫地机器人绕开桌腿、导航躲开堵车，都是这件事。",
+    scene:"你问 AI「从我们教室到食堂怎么走最近」，它可能给你一条地图上最短、但要翻花坛的路线——它算的是距离，不是「能不能走」。",
+    keys:["算法","寻路","搜索"]
+  },
+  {
+    id:"wordcloud", added:"2026-10-24", cat:"感知创作", en:"Word Cloud", cn:"词云", full:"Word Cloud",
+    alias:["word cloud","词云","文字云","词频图"],
+    badge:"WC", icon:"chart", level:"入门", tags:["可视化"],
+    one:"出现最多的词画得最大，一眼看出这段文字在讲什么。",
+    metaphor:"把你一年的作文丢进一个袋子，数一数哪个词出现最多——「然后」肯定最大，「操场」可能也不小。把这些词按次数排大小画成一张图，就是词云。它不读懂文章，只是在数数。",
+    scene:"把你们班的班级日志做成词云，最大的那个词往往就是这学期大家最常挂在嘴边的。",
+    keys:["可视化","词频","文本"]
+  },
+  {
+    id:"ai-ethics", added:"2026-10-24", cat:"安全伦理", en:"AI Ethics", cn:"AI伦理", full:"AI Ethics",
+    alias:["ai ethics","ai伦理","人工智能伦理","伦理"],
+    badge:"AE", icon:"warn", level:"入门", tags:["底线"],
+    one:"AI 该做什么、不该做什么，这条线由人划。",
+    metaphor:"班里有班规，不是因为大家会故意捣乱，是因为没规矩迟早出事。AI 也一样：它能模仿任何人的声音，那能不能随便模仿？它判卷子很准，那要不要告诉学生是机器判的？这些不是技术问题，是「我们想过什么样的生活」的问题。",
+    scene:"用 AI 给同学的作文打分，分打得很准——但要不要先问问本人愿不愿意被机器评？这就是 AI 伦理。",
+    keys:["底线","规矩","责任"]
+  },
+  {
+    id:"privacy", added:"2026-10-24", cat:"安全伦理", en:"Privacy", cn:"隐私", full:"Privacy",
+    alias:["privacy","隐私","个人信息","数据安全"],
+    badge:"PV", icon:"warn", level:"入门", tags:["底线"],
+    one:"你跟 AI 说的话，会留在别人的服务器上。",
+    metaphor:"你跟同桌说的小秘密，出了教室门就散了。可你跟 AI 说的话会存在别人的电脑里——有人能翻，也可能被拿来继续训练。你发一张自拍让它猜年龄，那张照片后来去了哪儿，你并不知道。",
+    scene:"把同学的照片传给 AI 玩「猜猜他是谁」，好玩是真好玩，但那张照片已经不在你手里了。",
+    keys:["底线","数据","个人信息"]
+  },
+];
 
   /* ============ 场景配对题库 ============ */
   var BANK = [
@@ -3829,7 +3874,12 @@ body[data-tour="1"] .view.on{animation:none}
     "embodied":"它就是让 AI 长在身体里，靠动手摔打去学本事，而不是光看书。",
     "ailaw":"它就是给 AI 定的规矩：哪些能做，哪些碰都不能碰。",
     "genairule":"它就是中国专门给「会生成内容的 AI」定的一套规矩，比如生成的内容要有标识。",
-  };
+      "turing-test":"就像网上聊天猜对面是人是鬼。聊了半小时你还分不清，那这台机器就算过关了。它考的不是「懂不懂」，是「像不像」。",
+    "path-planning":"就像你从教室去食堂挑路。机器会给每条路算个「要花多少」，然后挑总数最小的那条——它不会想「这条路挤不挤」，除非你把挤也算进去。",
+    "wordcloud":"就像数一数一篇作文里哪个词出现最多，然后把它写得特别大；出现少的写得小小的。一眼看过去，最大的那个词就是这篇的主角。",
+    "ai-ethics":"就像班规。不是因为谁会故意干坏事，是没规矩迟早要出事。AI 能做的事越来越多，哪些能做哪些不能做，得咱们自己先说清楚。",
+    "privacy":"就像你写在小本子上的话。跟同桌说完就完了；跟 AI 说完，它会留在别人的电脑里。发之前想一想：这句话我愿意被存下来吗？",
+};
 
   var RIGOR = {
     "ai":"「像人一样思考」只是个好记的说法。AI 不会懂、不会累、也没有想法；它是在海量数据里找规律，然后给出最像那么回事的结果。",
@@ -4013,7 +4063,12 @@ body[data-tour="1"] .view.on{animation:none}
     "embodied":"这方向目前还很早期，真正通用的机器人到现在还没有出现。",
     "ailaw":"各国的规定都不一样，而且一直在改，并不能拿旧说法当准。",
     "genairule":"它管的是面向公众的服务，自己在家玩并不算；具体条款以最新文本为准。",
-  };
+      "turing-test":"它测的是「像不像人」，不是「有没有智能」。机器可以靠背话术骗过裁判，却什么都不懂。所以通过图灵测试不等于会思考。",
+    "path-planning":"它是在一堆可能的路线里，按人定好的「代价」找最优解，不是在「理解」地图。代价怎么算由人写——你把堵车时间算进去，它才会躲堵车。",
+    "wordcloud":"它只数出现次数，不读懂意思。像「的」「了」「然后」这类词没有意义却常常最大，不做处理的话整张图就被它们占满了。",
+    "ai-ethics":"伦理不是技术上的「能不能」，是「应不应该」。同一个技术用在不同地方结论可能相反——给作文打分和给人定罪，标准不该一样。",
+    "privacy":"「删掉对话」不等于数据消失。服务端可能还留着记录，也可能早就拿去训练了。真要保护隐私，靠的是不上传，不是事后删除。",
+};
 
   var THINK = [
     {q:"生活里什么时候 AI 可能产生幻觉？想一想，然后举一个你自己的例子。", hint:"可以从「它不知道却硬要答」「答案编得很像真的」这两个方向想。", tags:["幻觉","分辨真假"], ref:"比如：让 AI 讲一个你们学校的历史，它可能编出一个根本不存在的老校长；或者问它一本你没听说过的书讲了什么，它会煞有介事地总结一大段。凡是「很具体、很确定，但你没法核实」的答案，都要留个心眼。"},
@@ -4603,7 +4658,27 @@ body[data-tour="1"] .view.on{animation:none}
     embodied:[{i:"person",k:"想法",t:"像小孩学骑车，摔几次就会了，不用先学力学。"},{i:"warn",k:"现状",t:"让机器人端稳一个杯子，其实非常难。"}],
     ailaw:[{i:"warn",k:"为什么要",t:"防止有人拿 AI 干坏事，也保护普通人的权益。"},{i:"book",k:"提醒",t:"具体条款会更新，用之前最好查一下最新的。"}],
     genairule:[{i:"check",k:"要求什么",t:"生成的内容要有标识、要保护个人信息、不能教人干坏事。"},{i:"eye",k:"你会看到",t:"AI 生成的图片上带的「AI」水印，就是按这个来的。"}],
-  };
+      "turing-test":[
+      {i:"chat",k:"你能试的",t:"随便找个 AI 助手聊五句日常，先别问它身份，看看你能不能从话里认出它是机器。"},
+      {i:"ask",k:"它露馅的地方",t:"问一句「今天外面热不热」，人会看窗外，它只会反问你在哪个城市——它接不到你的生活。"}
+    ],
+    "path-planning":[
+      {i:"route",k:"生活里",t:"导航避开拥堵、扫地机器人绕开桌腿、游戏里的角色追着你跑，背后都在做路径规划。"},
+      {i:"target",k:"它的短板",t:"让它规划「教室到食堂最近的路」，它可能给你一条翻花坛的——它算距离，不算能不能走。"}
+    ],
+    wordcloud:[
+      {i:"chart",k:"你能做的",t:"把一学期的班级日志，或者你自己的几篇作文复制进去生成词云，最大的那个词往往就是这学期的关键词。"},
+      {i:"book",k:"它露馅的地方",t:"文章里「然后」出现最多，于是它最大——可「然后」什么都没讲。词云只数数，不懂意思。"}
+    ],
+    "ai-ethics":[
+      {i:"warn",k:"课堂里",t:"用 AI 给作文打分很准，但要不要先告诉同学这是机器评的？这是伦理问题，不是技术问题。"},
+      {i:"person",k:"社会里",t:"AI 能模仿任何人的声音。能模仿，不等于可以模仿——这条线由人划，不由技术划。"}
+    ],
+    privacy:[
+      {i:"warn",k:"你马上能想到的",t:"把同学的照片传给 AI 玩「猜猜他是谁」，那张照片已经不在你手里了。"},
+      {i:"db",k:"它去哪了",t:"你跟 AI 说的话存在别人的服务器上。点「删除对话」只删了你这一侧的显示，服务端可能还留着。"}
+    ],
+};
 
   /* ============ 真实配图 / 实物图 ============
      产品与工具用的是官方公开素材（官网或 App Store 截图），
@@ -5681,7 +5756,39 @@ var SHOT2 = {
       vz:{"k":"flow","s":[["生成要有标识","图片视频都标出来"],["数据来源讲得清","训练用了啥说得清"],["出事找得到人","谁提供服务谁负责"]],"n":"核心一句：AI 生成的东西，得让人认得出来","lb":"生成式 AI 治理：让人认得出来是 AI 做的"},
       cap:"生成式 AI 治理：让人认得出来是 AI 做的",
       tip:"中国对「会生成内容的 AI」有一套专门规矩。落到用户身上最直观的一条：AI 生成的图片视频要有标识——刷到以假乱真的内容时，先找找有没有这行小字。"},
-  };
+      "turing-test":{kind:"chart",
+      vz:{"k":"vs","s":null,"n":"隔着屏幕问，问完还分不清，它就过关了",
+          "l":{"t":"屏幕后面：人","i":["会累，也会走神","有真事可以聊","不知道就说不知道"]},
+          "r":{"t":"屏幕后面：机器","i":["永远不会累","没有自己的生活","不知道也可能编一句"]},
+          "lt":"b","rt":"c","lb":"图灵测试：你分得清是哪一边吗"},
+      cap:"图灵测试：隔着屏幕，你还分得清吗",
+      tip:"1950 年图灵设计的这个游戏，考的不是「机器懂不懂」，是「机器像不像人」。所以一台机器就算过了关，也只是说得像——它依然不知道自己在说什么。这也是为什么今天所有 AI 助手都会先声明自己是程序。"},
+    "path-planning":{kind:"chart",
+      vz:{"k":"flow","s":[["把能走的路都列出来","拆成一格一格"],["给每一格标上代价","距离、时间、堵不堵"],["比出总代价最小的那条","挑最省的"],["照着走，撞墙就重算","发现走不通马上换"]],
+          "n":"它算的是「代价」，而代价怎么算由人写——你没算进去的，它就不会躲",
+          "lb":"路径规划：先列路，再标价，挑最省的"},
+      cap:"路径规划：先列路，再标价，挑最省的",
+      tip:"机器不「认识」地图，它只是在一堆候选路线里按人定的代价找最小的那个。所以你让它规划教室到食堂的最短路，它可能给你一条翻花坛的——它算距离，不算这条路能不能走。"},
+    "wordcloud":{kind:"chart",
+      vz:{"k":"bars","s":[{"t":"然后","v":1,"d":"出现最多，可什么都没讲","c":"d"},{"t":"操场","v":0.62,"d":"这学期最常去的地方","c":"c"},{"t":"考试","v":0.55,"d":"第二常出现","c":"b"},{"t":"同桌","v":0.4,"d":"也挺多","c":"a"}],
+          "n":"它只数次数，不懂意思——最大的那个词常常最没用",
+          "lb":"词云：出现越多的词画得越大"},
+      cap:"词云：出现越多的词，画得越大",
+      tip:"把你一年的作文丢进去，数一数哪个词出现最多，再按次数排大小画出来，就是词云。注意排第一的往往是「然后」「就是」这类词——它们出现最多，却什么都没说。所以做词云前要先去掉这些停用词。"},
+    "ai-ethics":{kind:"chart",
+      vz:{"k":"vs","s":null,"n":"左边是技术问题，右边不是——右边那条线得人自己划",
+          "l":{"t":"能不能做到","i":["几秒钟判完全班作文","能模仿任何人的声音","能认出班里的每个人"]},
+          "r":{"t":"该不该做","i":["要不要先告诉本人","本人同意了吗","判错了算谁的"]},
+          "lt":"b","rt":"d","lb":"AI 伦理：能做，不等于该做"},
+      cap:"AI 伦理：能做，不等于该做",
+      tip:"技术只回答「能不能」，伦理回答「应不应该」。同一件事换个场合结论可能完全相反：用 AI 给作文打分，和用 AI 给人做评价，标准不该一样。做之前先问一句：如果我是被判的那个人，我愿意吗。"},
+    "privacy":{kind:"chart",
+      vz:{"k":"flow","s":[["你说了一句","发给 AI 助手"],["它传到别人的服务器","已经不在你手机里"],["可能被存下来","留着日志"],["也可能拿去继续训练","你并不知道"]],
+          "n":"点「删除对话」只删了你这一侧的显示",
+          "lb":"隐私：你发出去的话，后来去了哪儿"},
+      cap:"隐私：你发出去的话去了哪儿",
+      tip:"跟同桌说完的话出了教室就散了，跟 AI 说的话会存在别人的服务器上，可能被翻看，也可能拿去继续训练。真要保护隐私，靠的是发之前想一想「我愿意它被存下来吗」，而不是事后点删除。"},
+};
   /* ============ 工具函数 ============ */
   function $(s,r){return (r||document).querySelector(s);}
   function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
@@ -5847,7 +5954,7 @@ var SHOT2 = {
       id:"u1", no:"第一单元", title:"AI 到底是什么", sub:"打地基：先把最根上的词弄清，后面才不会晕",
       ic:"book", masc:"robot",
       goal:"学完这一单元，你能用一句话说清 AI、机器学习、深度学习、大模型四者的关系，也明白「参数」「训练」「数据」这些天天听到的词到底指什么。",
-      ids:["ai","ml","dl","nn","algorithm","genai","training","dataset","param","overfit","llm","gpt","inference","localdeploy","ollama","chatgpt","deepseek","gemini","claude","sonnet","grok","gemma","qwen","ernie","wenxin","doubao","tongyi","kimi","zhipu","hunyuan","spark","yuanbao","baichuan","minimax","stepfun","perceptron"]
+      ids:["ai","ml","dl","nn","algorithm","genai","training","dataset","param","overfit","llm","gpt","inference","localdeploy","ollama","chatgpt","deepseek","gemini","claude","sonnet","grok","gemma","qwen","ernie","wenxin","doubao","tongyi","kimi","zhipu","hunyuan","spark","yuanbao","baichuan","minimax","stepfun","perceptron","turing-test","path-planning","wordcloud"]
     },
     {
       id:"u2", no:"第二单元", title:"怎么把话说明白", sub:"上手用：提问、给例子、让它一步步想，效果立刻不一样",
@@ -5865,7 +5972,7 @@ var SHOT2 = {
       id:"u4", no:"第四单元", title:"它是在哪里造出来的", sub:"进阶：训练、微调、压缩，还有安全与底线",
       ic:"cpu", masc:"chip",
       goal:"学完这一单元，你能讲清一个模型从「什么都不懂」到「能陪你聊天」要经过哪几步，也明白为什么要有安全护栏，以及 AGI 到底在争什么。",
-      ids:["finetune","sft","pretrain","rlhf","instruction-tuning","lora","distill","moe","quantize","rag-eval","supervised","unsupervised","rl","catforget","gpu","closedsource","opensource","huggingface","llama","mistral","alignment","jailbreak","guardrail","watermark","xai","agi","activation","loss","gradient","backprop","epoch","lr","cnn","rnn","gan","regress","tree","entropy","gain","gini","prune","kmeans","bayes","svm","knn","imgclass","detect","segment","faceid","voiceprint","labeling","recommend","tokenize","pos","wordvec","lm","mt","sentiment","mrc","qa","dialogue","ailaw","genairule","knowrep","rule","frame","kg","reason","expert","heuristic","astar","state","blind"]
+      ids:["finetune","sft","pretrain","rlhf","instruction-tuning","lora","distill","moe","quantize","rag-eval","supervised","unsupervised","rl","catforget","gpu","closedsource","opensource","huggingface","llama","mistral","alignment","jailbreak","guardrail","watermark","xai","agi","activation","loss","gradient","backprop","epoch","lr","cnn","rnn","gan","regress","tree","entropy","gain","gini","prune","kmeans","bayes","svm","knn","imgclass","detect","segment","faceid","voiceprint","labeling","recommend","tokenize","pos","wordvec","lm","mt","sentiment","mrc","qa","dialogue","ailaw","genairule","knowrep","rule","frame","kg","reason","expert","heuristic","astar","state","blind","ai-ethics","privacy"]
     },
   ];
   /* ============ 收藏 ============ */
@@ -7857,7 +7964,7 @@ var SHOT2 = {
       dout.setAttribute("data-path-cur",(pathCursor&&pathCursor.ids&&pathCursor.ids.length)?String((Number(pathCursor.i)||0)+1):"0");
       dout.setAttribute("data-path-cur-next",(pathCursor&&pathCursor.ids&&pathCursor.ids[pathCursor.i+1])?pathCursor.ids[pathCursor.i+1]:"");
       dout.setAttribute("data-shots",(function(){var c=0,k,T=[SHOT,SHOT2];for(var j=0;j<2;j++)for(k in T[j])if(T[j].hasOwnProperty(k))c++;return c;})());
-      dout.setAttribute("data-build","16");
+      dout.setAttribute("data-build","17");
     }catch(e){}
   }
   paintDataOut();

@@ -7,11 +7,13 @@
 
 | | |
 |---|---|
-| **在线体验** | https://ai-term-learning.app.workbuddy.host/ |
-| **版本演变史** | https://ai-term-learning.app.workbuddy.host/history/ （28 个版本，其中 17 个可点开回溯） |
+| **在线体验** | https://ai-term-learning.app.workbuddy.host/?sharecode=3GTT7UDUGA |
+| **版本演变史** | https://ai-term-learning.app.workbuddy.host/history/?sharecode=3GTT7UDUGA （28 个版本，其中 17 个可点开回溯） |
 | **形态** | 单文件网页应用（一个 `.html` 双击即开，零安装、零依赖） |
 | **适用** | 小学高年级 · 初中信息科技课 / AI 社团 / 家庭教育 |
 | **词条量** | 186 条（联网时自动合并线上词库为 187 条） |
+
+> 提示：上面两条链接请**整条复制**到浏览器，`?sharecode=...` 这一段不能省，只填域名会提示「链接不完整」。
 
 ---
 
@@ -51,7 +53,7 @@
 ## 三、怎么跑起来
 
 ### 最快的方式
-打开 → https://ai-term-learning.app.workbuddy.host/ → 直接玩。
+打开 → https://ai-term-learning.app.workbuddy.host/?sharecode=3GTT7UDUGA → 直接玩。
 
 ### 本地离线用
 1. 下载 `app/AI魔法翻译官-App.html`（约 1.4 MB）
@@ -137,7 +139,7 @@ v27 把词库从 131 条扩到 **181 条**（对照四套高中《人工智能�
 
 从第一行代码到成品，经历了 **28 个版本**，每次改动都留了可点开回溯的快照，全过程记录在演变页里：
 
-https://ai-term-learning.app.workbuddy.host/history/
+https://ai-term-learning.app.workbuddy.host/history/?sharecode=3GTT7UDUGA
 
 举几个公开谈也没关系的坑：
 

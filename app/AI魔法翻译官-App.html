@@ -242,6 +242,74 @@ body::before{
   box-shadow:0 4px 0 0 rgba(76,60,180,.28),0 10px 18px -10px rgba(90,107,255,.9);
 }
 
+/* ---------- 动手做：十四件小事 ---------- */
+.hstop{margin-bottom:16px}
+.hshead{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.hshead .hstit{flex:1 1 240px;min-width:0}
+.hshead h2{margin:0 0 6px;font-size:23px;letter-spacing:.3px}
+.hshead p{margin:0;font-size:13.5px;line-height:1.72;color:var(--ink2);overflow-wrap:anywhere}
+.hsprog{flex:0 0 190px;min-width:170px}
+.hsptop{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+.hsptop .hslab{font-size:12.5px;font-weight:800;color:var(--muted)}
+.hsptop .hsnum{font-size:15.5px;font-weight:900}
+.hspbar{height:9px;border-radius:99px;background:var(--track);overflow:hidden}
+.hspbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--p1),var(--p2));transition:width .5s ease}
+.hssay{margin-top:9px;font-size:12.5px;font-weight:700;color:var(--muted);min-height:17px;overflow-wrap:anywhere}
+.hsfilt{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hchip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink2);font-family:inherit;font-size:13px;font-weight:800;padding:7px 14px;border-radius:99px;cursor:pointer;transition:all .18s ease}
+.hchip:hover{border-color:var(--line3);color:var(--ink)}
+.hchip.on{background:linear-gradient(135deg,var(--p1),var(--p2));border-color:transparent;color:#fff;box-shadow:0 4px 10px -6px rgba(90,107,255,.9)}
+.hsunit{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0 12px;font-size:13.5px;font-weight:900;color:var(--ink)}
+.hsunit .no{font-size:11.5px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--p1),var(--p2));padding:3px 10px;border-radius:99px}
+.hsunit .sub{font-size:12px;font-weight:700;color:var(--muted);margin-left:auto}
+.hcard{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px 18px 15px;margin-bottom:14px;box-shadow:var(--sh2);transition:border-color .3s ease}
+.hcard.done{border-color:#9fdcbb}
+[data-theme="dark"] .hcard.done{border-color:#2c6b4a}
+.hctop{display:flex;align-items:center;gap:12px}
+.hcno{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:#fff;background:linear-gradient(135deg,var(--p1),var(--p2))}
+.hcno svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.hch{flex:1 1 auto;min-width:0}
+.hct{font-size:16.5px;font-weight:900;letter-spacing:.2px;line-height:1.35;overflow-wrap:anywhere}
+.hcm{font-size:12px;font-weight:700;color:var(--muted);margin-top:3px}
+.pill.net{background:rgba(255,146,60,.14);color:#b85c0a}
+.pill.off{background:rgba(40,175,125,.14);color:#17805e}
+[data-theme="dark"] .pill.net{background:rgba(255,170,90,.16);color:#ffbd7a}
+[data-theme="dark"] .pill.off{background:rgba(80,220,170,.15);color:#7fe3bb}
+.hcg{margin:11px 0 0;font-size:14px;line-height:1.78;color:var(--ink2);overflow-wrap:anywhere}
+.hcpanel{margin-top:12px;padding-top:12px;border-top:1.5px dashed var(--line2)}
+.hcsec+.hcsec{margin-top:14px}
+.hcl{display:inline-block;font-size:11.5px;font-weight:900;color:var(--p1t);background:rgba(90,107,255,.10);padding:3px 9px;border-radius:99px;margin-bottom:8px}
+[data-theme="dark"] .hcl{color:#aab3ff;background:rgba(139,149,255,.15)}
+.hcsec ol,.hcsec ul{margin:0;padding-left:20px}
+.hcsec li{font-size:13.5px;line-height:1.85;color:var(--ink2);overflow-wrap:anywhere}
+.hctip{margin-top:12px;font-size:13px;line-height:1.8;color:var(--ink2);background:var(--surface3);border-radius:12px;padding:11px 13px;overflow-wrap:anywhere}
+.hctip b{color:var(--ink)}
+.hctip.ok{background:rgba(40,175,125,.10)}
+[data-theme="dark"] .hctip.ok{background:rgba(80,220,170,.10)}
+.hcansb{display:flex;flex-direction:column;gap:7px}
+.kvb{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:start;font-size:13px;line-height:1.7;color:var(--ink2)}
+.kvb b{color:var(--ink);font-weight:900;overflow-wrap:anywhere}
+.kvb span{overflow-wrap:anywhere}
+.hcterms{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+.hcterm{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink2);font-family:inherit;font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:99px;cursor:pointer;transition:all .18s ease}
+.hcterm:hover{border-color:var(--p1);color:var(--p1);background:var(--surface3)}
+.hcterm.dim{cursor:default;opacity:.65}
+.hcacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.hcbtn,.hcdone{font-family:inherit;font-size:13px;font-weight:800;padding:8px 14px;border-radius:12px;cursor:pointer;border:1.5px solid var(--line);background:var(--surface);color:var(--ink2);transition:all .18s ease}
+.hcbtn:hover{border-color:var(--line3);color:var(--ink)}
+.hcdone{background:linear-gradient(135deg,var(--p1),var(--p2));border-color:transparent;color:#fff;box-shadow:0 4px 0 0 rgba(76,60,180,.26)}
+.hcdone:hover{color:#fff}
+.hcdone:active{transform:translateY(1px);box-shadow:0 1px 0 0 rgba(76,60,180,.26)}
+.hcard.done .hcdone{background:var(--surface);border:1.5px solid var(--line);color:var(--muted);box-shadow:none}
+@media (max-width:860px){
+  .tabs{flex-wrap:wrap}
+  .tab{flex:1 1 calc(33.333% - 5px)}
+}
+@media (max-width:560px){
+  .hsprog{flex:1 1 100%}
+  .kvb{grid-template-columns:1fr;gap:1px}
+  .hcard{padding:15px 14px 13px}
+}
 /* ---------- view ---------- */
 .view{display:none;position:relative}
 .view.on{display:block;animation:fade .34s ease}
@@ -1650,6 +1718,7 @@ body[data-tour="1"] .view.on{animation:none}
     <button class="tab" data-view="translate"><span class="tico"><svg viewBox="0 0 24 24"><path d="M4.8 5.6h9M9.3 3.6V5.6M11.7 5.6c-.7 3.3-2.9 6.2-5.8 8.2M7.1 8.4c1.2 2.5 3.1 4.4 5.5 5.5"/><path d="M12.8 20.4l3.5-8.3 3.5 8.3M14.1 17.6h4.4"/></svg></span>翻译机</button>
     <button class="tab" data-view="quiz"><span class="tico"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M8.2 11.1l7.4-4.2M8.2 12.9l7.4 4.2"/></svg></span>场景配对</button>
     <button class="tab" data-view="glossary"><span class="tico"><svg viewBox="0 0 24 24"><path d="M6 4h10.5A1.5 1.5 0 0 1 18 5.5v13A1.5 1.5 0 0 1 16.5 20H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M8 8.5h6.5M8 12h6.5M4 18a2 2 0 0 1 2-2h12"/></svg></span>名词图鉴</button>
+    <button class="tab" data-view="hands"><span class="tico"><svg viewBox="0 0 24 24"><path d="M8 13.2V6a1.6 1.6 0 0 1 3.2 0v5"/><path d="M11.2 11.2V4.8a1.6 1.6 0 0 1 3.2 0V11"/><path d="M14.4 11.6V7.4a1.6 1.6 0 0 1 3.2 0V15a6 6 0 0 1-6 6h-.9a5 5 0 0 1-5-5v-4a1.6 1.6 0 0 1 3.2 0"/></svg></span>动手做</button>
   </nav>
 
   <main>
@@ -1836,10 +1905,27 @@ body[data-tour="1"] .view.on{animation:none}
       <div class="cnt" id="gCnt"></div>
       <div class="grid" id="gGrid"></div>
     </section>
+    <section class="view" id="v-hands">
+      <div class="hstop">
+        <div class="hshead">
+          <div class="hstit">
+            <h2>动手做 · 十四件小事</h2>
+            <p>每一件都从你自己的事出发。做完一件，就按一下卡片上的「做完了，打个勾」，进度存在这台机器上。</p>
+          </div>
+          <div class="hsprog">
+            <div class="hsptop"><span class="hslab">已经做过</span><span class="hsnum" id="hsNum">0 / 14</span></div>
+            <div class="hspbar"><i id="hsFill"></i></div>
+          </div>
+        </div>
+        <div class="hssay" id="hsSay"></div>
+        <div class="hsfilt" id="hsFilters" role="group" aria-label="筛选动手做任务"></div>
+      </div>
+      <div id="hsList"></div>
+    </section>
   </main>
 
   <div class="note">
-    <b>这份原型能做什么：</b>顶部四个标签页分别是<b>首页、人话翻译机、场景配对、名词图鉴</b>，点一下就切过去；首页有一个会自己搅动、自动抽卡的<b>名词卡池</b>，抽到的卡能一键跳到完整解释；图鉴里除了 AI 技术名词，还收了 ChatGPT、DeepSeek 这类常见产品；两个核心模块都已真跑通——翻译机支持模糊搜索、真实例子和「猜你想找」，配对游戏有计分、连击、答对音效和小星星；名词图鉴能搜索、能按<b>等级</b>和<b>分类</b>两种条件筛选，学习进度会记在本机浏览器里。右上角可以一键切换<b>深色 / 浅色</b>、随时开关<b>音效</b>，选择都会被记住。所有内容都写在前端，<b>离线也能用</b>，放进手机浏览器就能演示。
+    <b>这份原型能做什么：</b>顶部六个标签页分别是<b>首页、学习主线、人话翻译机、场景配对、名词图鉴、动手做</b>，点一下就切过去；首页有一个会自己搅动、自动抽卡的<b>名词卡池</b>，抽到的卡能一键跳到完整解释；图鉴里除了 AI 技术名词，还收了 ChatGPT、DeepSeek 这类常见产品；两个核心模块都已真跑通——翻译机支持模糊搜索、真实例子和「猜你想找」，配对游戏有计分、连击、答对音效和小星星；名词图鉴能搜索、能按<b>等级</b>和<b>分类</b>两种条件筛选，学习进度会记在本机浏览器里。右上角可以一键切换<b>深色 / 浅色</b>、随时开关<b>音效</b>，选择都会被记住。所有内容都写在前端，<b>离线也能用</b>，放进手机浏览器就能演示。
   </div>
 
   <div class="vlink">
@@ -6386,8 +6472,8 @@ var SHOT2 = {
     return [
       {v:"home",sel:null,t:"欢迎来到 AI 名词学习屋",
        p:"这里把看不懂的 AI 黑话，一句一句翻译成人话。跟着走一小圈，一分钟就能把整个 App 摸熟。中途想退出，随时点右上角的关闭按钮。"},
-      {v:"home",sel:".tabs",t:"五个板块，点一下就切",
-       p:"首页抽卡、学习主线、翻译机、场景配对、名词图鉴。想干什么，直接点对应那一格就行。"},
+      {v:"home",sel:".tabs",t:"六个板块，点一下就切",
+       p:"首页抽卡、学习主线、翻译机、场景配对、名词图鉴、动手做。想干什么，直接点对应那一格就行。"},
       {v:"home",sel:"#pool",t:"卡池：摇一摇就出一张",
        p:"卡池每隔几秒会自己搅一搅、抽出一张名词卡。想自己抽，就点下面的「摇一摇，抽一张」；抽到的卡能一键跳到完整解释。"},
       {v:"home",sel:"#reviewCard",t:"今日复习：它记得你学过啥",
@@ -6400,6 +6486,8 @@ var SHOT2 = {
        p:"给你一个课堂场景，选出该用哪个 AI 名词把它搞定。每局 10 题，答对了有星星和清脆的「叮咚」声，答错会告诉你为什么。"},
       {v:"glossary",sel:"#gInput",topbar:true,t:"名词图鉴：想找哪个直接搜",
        p:"全部"+(n?" "+n+" 个":"")+" AI 名词都在这里，能搜、能按等级和分类筛。学过并标记过的词，会打上「已掌握」。"},
+      {v:"hands",sel:"#hsList",topbar:true,t:"动手做：十四件跟我有关的事",
+       p:"每一件都从你自己的事出发 —— 你的水杯、你们班的黑话、你那天的雨。做完一件，按一下卡片上的「做完了，打个勾」，进度会存在这台机器上。（往下滚，能看到全部十四件）"},
       {v:"home",sel:null,t:"就这些，去玩吧",
        p:"右上角还能切深色 / 浅色、开关音效；顶上的进度条会记住你掌握了多少词。想再看一遍，点首页那个「第一次来？」的按钮就行。"}
     ];
@@ -6646,6 +6734,7 @@ var SHOT2 = {
     scrollToView(view);
     if(view==="glossary")paintGlossary();
     if(view==="path")paintPath();
+    if(view==="hands")paintHands();
     if(view==="home")scheduleAuto();
   }
   $$(".tab").forEach(function(b){b.addEventListener("click",function(){go(b.dataset.view);});});
@@ -7404,6 +7493,214 @@ var SHOT2 = {
   }
   $("#gInput").addEventListener("input",function(){gQuery=this.value;paintGlossary();});
 
+  /* ============ 动手做：十四件小事 ============
+     进度跟「学过」分开存，卡片展开状态也记住：切走再回来还是原样。 */
+  var HANDS=[
+   {n:1,u:"u1",t:"隔着屏幕，你还分得清吗",cn:["图灵测试"],mins:"约 12 分钟",net:1,
+    goal:"找一个 AI 助手聊十句日常，中途不许问它身份。 写下你是第几句开始确定它不是人的 —— 或者，一直没能确定。",
+    steps:["挑一个你平时不用的 AI 助手（越陌生越好）", "像跟同学闲聊一样开口：\"今天好困\"\"中午吃什么好\"", "聊满十句。中途不许问\"你是不是 AI\"", "每聊三句就在纸上写一下：现在我觉得它是（人 / 机器 / 还说不好）", "把十句抄下来，标出让你改主意的那句"],
+    keep:["一张纸条：你第几句改的主意 + 那一句原话", "一句话：你是从\"它说错了\"看出来的，还是从\"它说得太对了\"看出来的"],
+    off:"同桌之间玩。一个人在纸背面写\"我是人\"或\"我是机器\"，另一个人问五个问题猜。你会发现，装机器很容易，装人才难。",why:"这个游戏考的不是\"它懂不懂\"，是\"它像不像\"。就算它骗过了你，它也依然不知道自己在说什么 —— 这就连着图灵测试。",
+    ans:[["第 3 句", "我：今天第三节好困。它：是不是昨晚没睡好？—— 到这里我还觉得像人"], ["第 5 句", "我：你猜我中午吃了啥。它：我不知道你吃了什么，你可以告诉我呀。"], ["改主意在这句", "换成同学会说\"食堂的鸡腿？\"，它不会"], ["它接不住的", "那种\"我们之间知道、但话里没说\"的部分"]]},
+   {n:2,u:"u1",t:"让它给你指条路",cn:["路径规划"],mins:"约 15 分钟",net:1,
+    goal:"问 AI 一句\"从我们教室到食堂怎么走最近\"，抄下它给的路线， 再真的走一遍 —— 看看它漏掉了什么。",
+    steps:["问它：从我们班教室到食堂，怎么走最近？把它的原话抄下来", "拿这张路线图对照真实学校：哪些地方其实走不通（锁着的门、花坛、在施工的口子）", "在下课时段走一遍，记下哪儿堵", "回去补一句：\"不能翻花坛、不能穿过锁着的门、下课时二楼梯最挤\" —— 再问一次", "两条路线并排看"],
+    keep:["两条路线 + 一句填空：它算的是 ______，不是 ______"],
+    off:"自己在纸上画张学校简图，规定自己只准按\"直线最短\"走，看走出什么路线。人凭感觉躲开的那些（挤、绕、锁着），机器都得你一条条告诉它。",why:"它是在一堆候选路线里，按人定好的\"代价\"挑最小的那条。代价怎么算由人写 —— 你没写进去的，它就不会躲。这就连着路径规划。",
+    ans:[["它给的", "出教室门 → 直穿花坛 → 食堂后门（最短）"], ["实际能走的", "出教室门 → 绕到连廊 → 食堂正门（多了 40 米）"], ["补一句之后", "它改了，改成\"走连廊再右转\"，但没算下课那波人"], ["填空", "它算的是距离，不是能不能走、挤不挤"]]},
+   {n:3,u:"u1",t:"数一数它要算多少次",cn:["神经网络", "深度学习"],mins:"约 10 分钟",net:0,
+    goal:"画一张只有三层的网，数数连线有几条。再把中间层加宽，重数一遍 —— 你会亲手摸到\"深度\"为什么那么吃算力。",
+    steps:["纸上画三列：左边 3 个格子（输入）、中间 4 个（隐藏层）、右边 2 个（输出）", "把相邻两列之间每个格子都连上线，数一数一共几条 —— 这就是它要算的次数", "中间那列改成 100 个格子，重数一遍", "再想一层：如果中间不是一层，是十层，每层都 100 个呢", "把三个数字写在一起"],
+    keep:["三个数字 + 一句：层数没变，只是中间变宽，计算量就翻了 ____ 倍"],
+    off:"",why:"全程纸笔，不用联网。数错也没关系，重点是\"翻了多少倍\"这个量级。",
+    ans:[["3 → 4 → 2", "3×4 + 4×2 = 20 条"], ["3 → 100 → 2", "3×100 + 100×2 = 500 条（25 倍）"], ["十层、每层 100", "3×100 + 100×100×9 + 100×2 ≈ 9 万条"], ["所以", "中间那层加宽一点，后面全跟着涨。这就是\"深\"的代价"]]},
+   {n:4,u:"u1",t:"把这一年的自己丢进去",cn:["词云", "分词"],mins:"约 10 分钟",net:1,
+    goal:"拿你自己写过的东西（周记、作文、这一学期的班级日志都行）， 让 AI 数一数哪个词出现最多。看看排在第一个的是什么。",
+    steps:["找一段你自己写的文字，越长越好（一学期的周记最好）", "让它统计出现最多的 10 个词，按次数从多到少列出来", "看排第一的是什么", "如果排第一的是\"然后\"\"就是\"\"其实\" —— 让它去掉这些词，再来一次", "两次结果并排"],
+    keep:["两列词 + 一句：去掉那些空词之后，浮上来的是 ______"],
+    off:"自己数。拿一篇自己的作文，用笔把\"然后\"圈出来，五分钟能数完 —— 数完你自己就知道了。",why:"它只数出现次数，不读懂意思。出现最多的词常常是最没用的那个。这就连着词云和分词。",
+    ans:[["第一次", "然后 47 / 就是 31 / 其实 28 / 操场 9"], ["去掉之后", "操场 9 / 月考 7 / 同桌 6 / 下雨 4"], ["浮上来的", "是我这一学期真正在过的日子"], ["它露馅的地方", "它不知道\"然后\"什么都没讲"]]},
+   {n:5,u:"u2",t:"写三个最丑的字让它认",cn:["光学字符识别"],mins:"约 10 分钟",net:1,
+    goal:"同一个字写三遍，让它认。 看完你会知道：它认的是形状，不是字。",
+    steps:["在纸上写同一个字三遍：一笔一划的、正常写的、你自己都快认不出的连笔", "拍下来（光线别太暗），让它认这三个字", "再写两个完全不同的字，但故意写得像：比如\"未\"和\"末\"、\"土\"和\"士\"", "看它认错没有", "最后一招：把纸斜着拍，看它会不会改口"],
+    keep:["三个字的识别结果 + 一句：它是照 ______ 猜的"],
+    off:"同桌互相认对方的字。人认字能靠\"这句话该怎么讲得通\"兜底，机器没有这个 —— 这正是它比你弱的地方。",why:"它把字当成图形在看：数笔画的走向、交叉、比例。字写成什么样，直接决定它认成什么。这就连着光学字符识别。",
+    ans:[["一笔一划", "认对了"], ["正常写", "认对了"], ["连笔", "认成了另一个字（把\"谢\"认成\"榭\"）"], ["未 / 末", "认反了一次"], ["斜着拍", "它改口了 —— 同一个字，角度一变结论就变"], ["它是照什么猜的", "照形状猜的，不照意思。你不认识的字还能靠上下文蒙，它没那句话可蒙"]]},
+   {n:6,u:"u2",t:"用方言小声说一句",cn:["语音识别"],mins:"约 8 分钟",net:0,
+    goal:"同一句话，说三遍：正常说、含混地说、用方言说。 看看它给你打成什么字。",
+    steps:["想一句短话，比如\"明天带伞\"", "用手机输入法的语音输入，正常说一遍，记下它打出的字", "含着一口水（或者小声到几乎听不见）再说一遍", "用你家的方言说一遍", "三行结果并排"],
+    keep:["三行字。第三行八成最好笑，可以发班群"],
+    off:"它先把声音切成一小段一小段，猜每段的音，再拼成字。你发音一变，它猜的音就跟着变。这就连着语音识别。",why:"关掉网络也能做 —— 很多输入法的语音识别有离线模式，正好顺便对比一下离线和在线差多少。",
+    ans:[["正常说", "明天带伞 ✅"], ["小声说", "明天带伞 ✅（意外地准）"], ["方言说", "明早带扇 / 门头带三"], ["为什么", "它学的是普通话的音。方言不在它的表里，它就照着最接近的音硬凑一个字"], ["顺带发现", "人听方言靠的是\"这话在这儿该是什么意思\"，它没这个"]]},
+   {n:7,u:"u2",t:"一件它特别自信地答错的事",cn:["幻觉", "偏见"],mins:"约 12 分钟",net:1,
+    goal:"找一件 AI 给过你的、说得特别肯定但其实是错的答案。 想不起来就去问它一件你恰好知道答案的事。",
+    steps:["先回忆：有没有一次，它给了一个特别肯定的答案，你后来发现是错的", "想不起来就去问：问它一件你恰好知道答案的事（比如你们学校哪年建的）", "把它那句自信的话抄下来，和你心里的正确答案并排", "再问一遍同样的问题，看它这次说的跟上次一不一样", "最后写下：如果当时你不知道答案，你会不会信它"],
+    keep:["一句它编的话 + 一句真话 + 一句：它为什么会这么肯定"],
+    off:"大部分不用联网（靠回忆就行），但第 2 步\"问它一件你知道答案的事\"，建议真去问一次，印象深得多。",why:"",
+    ans:[["问", "我们学校建校是哪一年？"], ["它说", "1998 年（很肯定）"], ["其实是", "2003 年"], ["再问一遍", "这回说 2005 年 —— 两次不一样，但两次都很肯定"], ["为什么会这么肯定", "它没有\"我不知道\"这个选项，它总得接一句"], ["如果我不知道答案", "我八成会信，而且会写进作业里"]]},
+   {n:8,u:"u3",t:"找一件你天天用的东西，里面藏着 AI",cn:["智能机器人", "对话式 AI 助手"],mins:"约 10 分钟",net:0,
+    goal:"你身上或者桌上，一定有个东西里藏着 AI。 找到它，说说它替你做了什么决定。",
+    steps:["从你一天要用的东西里挑一件：手机的人脸解锁、输入法的候选词、外卖的预计送达时间、刷不完的那个\"下一条\"", "写下来：它替你做了什么决定", "追问一句：这个决定，它凭什么做？（它看过你的什么）", "再想一件：如果它做错了，你会怎么样", "两件并排，挑一件写到卡片上"],
+    keep:["一张小卡片：什么东西 → 替我决定什么 → 凭什么 → 错了会怎样"],
+    off:"能自己动手做完一整套事的，叫智能体；会跟你一来一回聊的，叫对话式 AI 助手。它们不是只有聊天框那一种样子，更多时候藏在你看不见的地方。",why:"不用联网，也不用 AI。这是观察题 —— 你只是第一次认真看那些天天在替你做决定的东西。",
+    ans:[["我挑的", "手机输入法的候选词"], ["替我决定", "我打\"xs\"时，第一个跳出来的是\"学生\"还是别的"], ["凭什么", "它记着我平时打过什么、在哪个 App 里打"], ["错了会怎样", "我发错一个词，对方误会"], ["意外发现", "我拿朋友的手机打同样的字，第一个候选不一样 —— 它不是在\"认字\"，是在\"认我\""]]},
+   {n:9,u:"u4",t:"把\"怎么叠校服\"讲给它听",cn:["知识表示"],mins:"约 12 分钟",net:0,
+    goal:"挑一件你会做但说不清的事，把步骤写给 AI 让它照做。 看它第几步开始乱。",
+    steps:["挑一件你闭着眼都能做的事：叠校服、系鞋带、把书按大小排好", "把步骤写成 5 条，别超过 5 条", "让 AI（或者同桌）严格照字面执行，不许自己补脑", "它卡住的那一步，就是你说得最含糊的那一步", "改到第三版，直到它一步没错"],
+    keep:["第一版和第三版并排 + 一句：第一版里最含糊的是第 ____ 条"],
+    off:"不用联网：找个同桌当\"机器\"，让他严格照你说的做，不许自己理解。你会发现\"把袖子折过来\"这种话有多靠不住。",why:"人会自己补上没说出口的那部分，机器不会。把一件事讲成机器能照做的步骤，这件事本身有个名字 —— 知识表示。",
+    ans:[["第一版第 2 条", "把袖子折过来"], ["同桌做的", "他把两只袖子都往前面拉，衣服变成了一个团"], ["我想说的", "其实是\"把袖子往衣服内侧折\""], ["第三版", "把左袖沿肩膀缝线向内侧折，让袖口贴到右腋下"], ["最含糊的", "第 2 条。我以为我说清楚了，是因为我自己知道我想干嘛"]]},
+   {n:10,u:"u4",t:"喂它五条你的数据",cn:["监督学习", "训练", "过拟合"],mins:"约 12 分钟",net:1,
+    goal:"给它 5 条\"什么样的歌我会收藏\"，让它猜第 6 首。 第 6 首故意挑一首跟前 5 条都不太像的。",
+    steps:["写 5 首歌，每首后面标 收 / 不收（你的真实答案）", "把它们给 AI，说：照这个规律学", "给它第 6 首 —— 挑一首你其实会收、但跟前面 5 首都不像的", "看它猜什么，为什么", "再想：如果你给它 50 条呢，会不会准一点"],
+    keep:["它的答案 + 你的真实答案 + 一句：它抓着的是 ______"],
+    off:"不用联网：同桌互猜。给同桌看你那 5 首，让他猜第 6 首 —— 人会先问\"你什么时候听\"，机器不会。",why:"",
+    ans:[["我给的 5 首", "四首慢的（收），一首快的（不收）"], ["第 6 首", "一首快歌，但那阵子我天天循环"], ["它猜", "不收。理由是\"节奏快\""], ["其实", "收。我那阵子天天跑步"], ["它抓着的是", "\"慢=收\"这一条。它不知道我什么时候听、跟谁一起听、那天在干嘛"], ["给 50 条呢", "会好一点，但它永远不知道\"我在跑步\""]]},
+   {n:11,u:"u4",t:"让它给你的歌单分堆",cn:["K-均值聚类", "无监督学习"],mins:"约 12 分钟",net:1,
+    goal:"写下你最近听的 12 首歌，让它分成 3 堆并给每堆起名字。 看看它起的名字跟你心里想的一不一样。",
+    steps:["写下你最近常听的 12 首歌（歌名就行）", "让它分成 3 堆，给每堆起个名字", "你自己也分一次，给每堆起个名字", "两边并排，看差在哪", "再让它分成 5 堆 —— 看它怎么改"],
+    keep:["它分的 3 堆 + 你分的 3 堆 + 一句：它按 ______ 分，我按 ______ 分"],
+    off:"不用联网：自己分，写在纸上就行 —— 重点不是让它分，是看你和它分的有什么不一样。",why:"这一次你没给它任何答案，它自己找的规律 —— 这叫无监督学习。最常用的一招叫 K-均值聚类：先随便分几堆，再反复挪，直到每堆内部都挺像。",
+    ans:[["它分的", "深夜抒情 / 节奏电子 / 国语流行"], ["我分的", "跑步时听 / 写作业时听 / 跟我妈一起听时她不骂我的"], ["差在哪", "它按曲子像不像分，我按我在干嘛分"], ["分成 5 堆之后", "它把\"深夜抒情\"又拆成两堆；我还是那三堆 —— 因为我的场景没变"], ["它不知道的", "它不知道第 7 首是运动会那天放的"]]},
+   {n:12,u:"u4",t:"你点了一个视频之后",cn:["推荐系统"],mins:"约 10 分钟",net:0,
+    goal:"随便点一个你平时根本不看的内容，然后往下刷十条， 记下它给你推了什么。",
+    steps:["打开你最常用的那个 App（哪个都行）", "故意点一个你平时不看的视频 / 商品 / 帖子 —— 就点一下，看完", "往下刷十条，把这十条是什么记下来", "数一数：十条里有几条是你真想要的", "写下：它是从我的哪一步猜出来我喜欢这个的"],
+    keep:["十条里你真感兴趣的条数 + 一句：它是从我的 ______ 猜的"],
+    off:"",why:"它不认识你，它只知道你点过什么、停了多久、划走了什么。你点的那一下，就是它唯一的依据。这就连着推荐系统。",
+    ans:[["我故意点的", "一个钓鱼视频（我完全不懂钓鱼）"], ["接下来十条", "八条钓鱼，一条户外，一条广告"], ["我想要的", "零条"], ["它是从哪猜的", "就从那一次点击 —— 一次就够了"], ["后来", "我花了两天才把它刷回来"], ["顺带想", "我以为是我在挑内容，其实是我点什么它给什么"]]},
+   {n:13,u:"u4",t:"它还认得你吗",cn:["人脸识别"],mins:"约 10 分钟",net:1,
+    goal:"拍四张自己的照片，看它认出几张。 或者直接用手机的人脸解锁做一遍。",
+    steps:["拍四张：正脸、侧脸、戴口罩、只露半张（用手挡住一半）", "问它：这几张是同一个人吗？每张是什么表情", "再用手机的人脸解锁做一遍：戴口罩能不能解开？关了灯能不能解开", "记下哪一张它开始不确定", "想想：如果是门口的考勤机认不出你，你会怎么样"],
+    keep:["四张的结果 + 一句：它靠的是 ______"],
+    off:"不用联网：手机自带的人脸解锁就能做 —— 戴口罩、侧着、晚上关灯各试一次，比问 AI 更直观。",why:"它认的是脸上那些点的相对位置，不是在\"认你这个人\"。光线、角度、遮住一半，都会让它不确定。这就连着人脸识别。",
+    ans:[["正脸", "认出了，还说我在笑"], ["侧脸", "还是同一个人，但表情说不出来了"], ["戴口罩", "不确定了，说\"可能是\""], ["露半张", "认成了别人"], ["手机解锁", "戴口罩解不开，关灯也解不开"], ["它靠的是", "脸上那些位置关系。遮掉一部分，关系就断了"], ["如果是考勤机", "我得站那儿摘口罩 —— 机器不会为我变通"]]},
+   {n:14,u:"u4",t:"你发出去的东西，后来去了哪儿",cn:["隐私", "AI伦理"],mins:"约 10 分钟",net:0,
+    goal:"回想一下你这学期发给 AI 的东西：照片、名字、作文、聊天记录。 现在想一想，它们后来去了哪儿。",
+    steps:["列一张清单：你给过 AI 什么（同学的照片？自己的作文？家里的事？）", "每一条后面写：如果这条被别人看到，我会怎么样", "挑出你最后悔的一条", "现在去把那条对话删掉 —— 然后想一想：删掉就真的没了吗", "最后写一句：下次我会怎么做"],
+    keep:["那张清单 + 最后那句\"下次我会怎么做\"", "这一份不用交，也不用念给别人听"],
+    off:"",why:"你跟同桌说完的话，出教室就散了；你发给 AI 的话，会存在别人的服务器上，可能被翻看，也可能拿去接着训练。点\"删除对话\"只删了你这一侧的显示 —— 这就连着隐私。要不要发，是AI伦理的事：技术只回答\"能不能\"，人回答\"该不该\"。",
+    ans:[["给过的", "三张同学照片（玩\"猜猜他是谁\"）、两篇作文、一次跟家里吵架的经过"], ["最后悔的", "那三张照片。那不是我的东西"], ["删掉之后", "我这边没了。但那三张照片已经发出去过一次了，我不知道它还在不在"], ["下次", "同学的东西，我先问一句\"我能发吗\""], ["一句话", "能做的事，不等于该做的事"]]},
+  ];
+  var HKEY="aimagic.hands.v1";
+  var hsState={done:{},open:{},filter:"all"};
+  try{var rawH=localStorage.getItem(HKEY);if(rawH){var hh=JSON.parse(rawH)||{};if(hh&&typeof hh==="object"){
+    hsState.done=(hh.done&&typeof hh.done==="object")?hh.done:{};
+    hsState.open=(hh.open&&typeof hh.open==="object")?hh.open:{};
+    hsState.filter=typeof hh.filter==="string"?hh.filter:"all";}};}catch(e){}
+  function saveHands(){try{localStorage.setItem(HKEY,JSON.stringify(hsState));}catch(e){}}
+  function hsCount(){var c=0;for(var i=0;i<HANDS.length;i++){if(hsState.done[HANDS[i].n])c++;}return c;}
+  function cn2id(name){
+    for(var i=0;i<TERMS.length;i++){if(TERMS[i].cn===name)return TERMS[i].id;}
+    return "";
+  }
+  function unitById(uid){
+    for(var i=0;i<PATH.length;i++){if(PATH[i].id===uid)return PATH[i];}
+    return null;
+  }
+  function upTo(el,sel){
+    while(el&&el!==document){if(el.matches&&el.matches(sel))return el;el=el.parentNode;}
+    return null;
+  }
+  var HSF=[{k:"all",t:"全部"},{k:"todo",t:"还没做的"},{k:"done",t:"做过的"}];
+  function hcardHTML(h){
+    var d=!!hsState.done[h.n];
+    var ops=(hsState.open[h.n]||"").split(",");
+    var u=unitById(h.u);
+    var terms="",i;
+    for(i=0;i<h.cn.length;i++){
+      var tid=cn2id(h.cn[i]);
+      terms+=tid?('<button class="hcterm" data-jump="'+esc(tid)+'">'+esc(h.cn[i])+'</button>')
+                :('<span class="hcterm dim">'+esc(h.cn[i])+'</span>');
+    }
+    var st="<li>"+"</li><li>";
+    return '<div class="hcard'+(d?" done":"")+'" data-id="'+h.n+'">'
+      + '<div class="hctop">'
+      +   '<span class="hcno">'+(d?'<svg viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg>':esc(String(h.n)))+'</span>'
+      +   '<div class="hch"><div class="hct">'+esc(h.t)+'</div>'
+      +     '<div class="hcm">'+esc(u?(u.no+" · "+u.title):"")+'　·　'+esc(h.mins)+'</div></div>'
+      +   '<span class="pill '+(h.net?"net":"off")+'">'+(h.net?"要联网":"不用联网")+'</span>'
+      + '</div>'
+      + '<div class="hcg">'+esc(h.goal)+'</div>'
+      + '<div class="hcpanel" data-p="steps"'+(ops.indexOf("steps")>=0?"":" hidden")+'>'
+      +   '<div class="hcsec"><span class="hcl">怎么做</span><ol>'
+      +     h.steps.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ol></div>'
+      +   '<div class="hcsec"><span class="hcl">做完留下</span><ul>'
+      +     h.keep.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+'</ul></div>'
+      +   (h.off?'<div class="hctip"><b>不用联网也行：</b>'+esc(h.off)+'</div>':'')
+      +   (h.why?'<div class="hctip ok">'+esc(h.why)+'</div>':'')
+      + '</div>'
+      + '<div class="hcpanel" data-p="ans"'+(ops.indexOf("ans")>=0?"":" hidden")+'>'
+      +   '<div class="hcansb">'
+      +     h.ans.map(function(kv){return '<div class="kvb"><b>'+esc(kv[0])+'</b><span>'+esc(kv[1])+'</span></div>';}).join("")
+      +   '</div></div>'
+      + '<div class="hcterms">'+terms+'</div>'
+      + '<div class="hcacts">'
+      +   '<button class="hcbtn" data-act="steps" aria-expanded="'+(ops.indexOf("steps")>=0?"true":"false")+'">做法 '+h.steps.length+' 步</button>'
+      +   '<button class="hcbtn" data-act="ans" aria-expanded="'+(ops.indexOf("ans")>=0?"true":"false")+'">答案（做完再看）</button>'
+      +   '<button class="hcdone" data-act="done">'+(d?"做过了 · 撤销":"做完了，打个勾")+'</button>'
+      + '</div></div>';
+  }
+  function paintHands(){
+    var f=hsState.filter,c=hsCount(),total=HANDS.length,html="",i;
+    var fill=$("#hsFill"),num=$("#hsNum"),say=$("#hsSay");
+    if(fill)fill.style.width=Math.round(c/total*100)+"%";
+    if(num)num.textContent=c+" / "+total;
+    if(say)say.textContent=(c===0?"一件都还没动手，从最上面那件开始就行。"
+      :(c===total?"十四件都做完了 —— AI 差的那么一点，恰好是「我」的那一点。"
+      :("还有 "+(total-c)+" 件没做。做完的会换个颜色，按一下撤销就能重做。")));
+    for(var ui=0;ui<PATH.length;ui++){
+      var u=PATH[ui],show=[];
+      for(i=0;i<HANDS.length;i++){
+        var h=HANDS[i];
+        if(h.u!==u.id)continue;
+        var d=!!hsState.done[h.n];
+        if(f==="all"||(f==="todo"&&!d)||(f==="done"&&d))show.push(h);
+      }
+      if(!show.length)continue;
+      html+='<div class="hsunit"><span class="no">'+esc(u.no)+'</span><span>'+esc(u.title)+'</span>'
+        + '<span class="sub">'+show.length+' 件</span></div>';
+      for(i=0;i<show.length;i++)html+=hcardHTML(show[i]);
+    }
+    if(!html)html='<div class="hintbox"><div class="ht">'+(f==="done"?"还没有做完的":"全都做完了")+'</div>'
+      + '<p>'+(f==="done"?"做完一件回来，这里就会多一件。":"做完了想重来？回去按一下卡片上的撤销就行。")+'</p></div>';
+    $("#hsList").innerHTML=html;
+    $("#hsFilters").innerHTML=HSF.map(function(x){
+      return '<button class="hchip'+(hsState.filter===x.k?" on":"")+'" data-f="'+x.k+'">'+esc(x.t)+'</button>';
+    }).join("");
+    $$("#hsFilters .hchip").forEach(function(b){
+      b.addEventListener("click",function(){hsState.filter=b.dataset.f;saveHands();paintHands();});
+    });
+    $$("#hsList .hcbtn").forEach(function(b){
+      b.addEventListener("click",function(){
+        var card=upTo(b,".hcard");if(!card)return;
+        var n=card.dataset.id,act=b.dataset.act;
+        var p=card.querySelector('.hcpanel[data-p="'+act+'"]');
+        if(!p)return;
+        p.hidden=!p.hidden;
+        b.setAttribute("aria-expanded",p.hidden?"false":"true");
+        var ops=(hsState.open[n]||"").split(",").filter(Boolean);
+        var at=ops.indexOf(act);
+        if(!p.hidden){if(at<0)ops.push(act);}else{if(at>=0)ops.splice(at,1);}
+        if(ops.length)hsState.open[n]=ops.join(",");else delete hsState.open[n];
+        saveHands();
+      });
+    });
+    $$("#hsList .hcdone").forEach(function(b){
+      b.addEventListener("click",function(){
+        var card=upTo(b,".hcard");if(!card)return;
+        var n=parseInt(card.dataset.id,10);
+        if(hsState.done[n])delete hsState.done[n];else hsState.done[n]=1;
+        saveHands();
+        var w=0;try{w=window.scrollY;}catch(e){}
+        paintHands();
+        try{window.scrollTo(0,w);}catch(e){}
+      });
+    });
+    $$("#hsList button.hcterm").forEach(function(b){
+      b.addEventListener("click",function(){if(b.dataset.jump)jumpTo(b.dataset.jump);});
+    });
+    try{document.body.setAttribute("data-tasks-done",c);}catch(e){}
+  }
   /* ============ 学习主线：四个单元 ============
      进度不单独存：一个词条只要被「标记为我学会了」，它所在的单元就自动推进。
      另外单独存「当前展开的单元」和「已读过的单元」，让界面记住你看到哪了。 */
@@ -7970,9 +8267,12 @@ var SHOT2 = {
       dout.setAttribute("data-path-cur",(pathCursor&&pathCursor.ids&&pathCursor.ids.length)?String((Number(pathCursor.i)||0)+1):"0");
       dout.setAttribute("data-path-cur-next",(pathCursor&&pathCursor.ids&&pathCursor.ids[pathCursor.i+1])?pathCursor.ids[pathCursor.i+1]:"");
       dout.setAttribute("data-shots",(function(){var c=0,k,T=[SHOT,SHOT2];for(var j=0;j<2;j++)for(k in T[j])if(T[j].hasOwnProperty(k))c++;return c;})());
-      dout.setAttribute("data-build","18");
+      dout.setAttribute("data-tasks",HANDS.length);
+      dout.setAttribute("data-tasks-done",hsCount());
+      dout.setAttribute("data-build","19");
     }catch(e){}
   }
+  paintHands();
   paintDataOut();
 
   /* 静默联网更新：不阻塞首屏，拉不到就安静用本地词库 */

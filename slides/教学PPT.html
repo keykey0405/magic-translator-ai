@@ -112,10 +112,11 @@ h2{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin-bottom:8px;font-
     <h1>《AI 魔法翻译官》<br><span class="grad">把 AI 名词翻译成人话</span></h1>
     <p class="lead">不是一本词典，而是一个「名词翻译机 + 场景模拟器」——把抽象的英文缩写翻译成孩子听得懂的话，把陌生的名词放回真实的教学场景里。</p>
     <div class="badges">
-      <span class="badge">平台：<b>WorkBuddy</b></span>
+      <span class="badge">开发：<b>WorkBuddy Agent</b></span>
+      <span class="badge">运行：<b>离线规则式网页</b></span>
       <span class="badge">形态：<b>单文件网页 · 双击即开</b></span>
-      <span class="badge">面向：<b>小学高年级 · 初中</b></span>
-      <span class="badge">词条：<b>187 条</b></span>
+      <span class="badge">面向：<b>中小学 AI 初学者</b></span>
+      <span class="badge">词条：<b>本地 186 · 联网 187</b></span>
     </div>
     <div><span class="tag">在线体验：完整链接见仓库 README（需带分享码）</span></div>
   </div>
@@ -125,7 +126,7 @@ h2{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin-bottom:8px;font-
 <section class="slide">
   <div class="kicker">01 · 我们发现了什么</div>
   <h2>中小学 AI 课最大的难点，不是算法，是“名词天书”</h2>
-  <p class="sub">我们做的第一件事，不是写代码，是把课堂上的真实困难一条条列出来。</p>
+  <p class="sub">我们做的第一件事，不是写代码，是把基于需求分析归纳的常见学习困难列清楚。</p>
   <div class="body">
     <div class="grid g4" style="margin-bottom:22px">
       <div class="c"><div class="lb"><span class="dot"></span>概念太抽象</div><p>定义套定义，学生听完只会念，说不出<b>它到底能干嘛</b>。</p></div>
@@ -134,7 +135,7 @@ h2{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin-bottom:8px;font-
       <div class="c"><div class="lb"><span class="dot"></span>老师不好讲</div><p>缺一条能带全班往前走的主线，备课成本高。</p></div>
     </div>
     <div class="c" style="border-color:#ecd9ff;background:linear-gradient(100deg,#f7f4ff,#fdf9ff)">
-      <p class="q" style="margin:0">一句话：<b>学生不是学不会，是没兴趣。</b>而兴趣的开关，往往是“这个词跟我有什么关系”。</p>
+      <p class="q" style="margin:0">对初学者而言，<b>术语门槛常比算法本身更容易造成退缩。</b>先建立“这个词跟我有什么关系”的联系，再进入准确概念。</p>
     </div>
   </div>
 </section>
@@ -272,7 +273,7 @@ h2{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin-bottom:8px;font-
         <div class="opt"><b>A.</b> 插件</div>
         <div class="opt ok"><b>B.</b> 知识库 ✓</div>
         <div class="opt"><b>C.</b> 提示词</div>
-        <div style="margin-top:14px;background:#f6fdfa;border:1px solid #cfeee2;border-radius:12px;padding:11px 13px;font-size:14.5px;color:#0b7a5f">答对啦！<b>知识库</b>就是 AI 的“专属参考书”，把教材喂给它，它就不敢乱说了。</div>
+        <div style="margin-top:14px;background:#f6fdfa;border:1px solid #cfeee2;border-radius:12px;padding:11px 13px;font-size:14.5px;color:#0b7a5f">答对啦！<b>知识库</b>就是 AI 的“专属参考书”，知识库能提供专属参考资料，降低无依据回答的风险，但仍需核对来源。</div>
       </div>
       <div class="c" style="flex:1">
         <div class="lb"><span class="dot"></span>设计要点</div>
@@ -378,14 +379,14 @@ h2{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin-bottom:8px;font-
 <!-- 13 数据 -->
 <section class="slide">
   <div class="kicker">12 · 它是怎么做出来的</div>
-  <h2>从一个想法到能上课，中间是 30 个正式版本</h2>
-  <p class="sub">全过程留有可点开回溯的快照（完整链接见仓库 README）</p>
+  <h2>从一个想法到可交付，中间是 30 个正式版本</h2>
+  <p class="sub">另有 1 个起点节点，20 个版本留有可交互快照；词库参考沪科版、教科版、人教版、粤教版《人工智能初步》</p>
   <div class="body">
     <div class="grid g4" style="margin-bottom:20px">
-      <div class="c"><div class="num">187<small>条</small></div><p style="margin-top:8px">人工撰写与校对的词条</p></div>
+      <div class="c"><div class="num">186<small>条</small></div><p style="margin-top:8px">内置词条；联网合并后 187 条</p></div>
       <div class="c"><div class="num">30<small>版</small></div><p style="margin-top:8px">正式版本，20 个可点开</p></div>
-      <div class="c"><div class="num">1.9<small>MB</small></div><p style="margin-top:8px">单文件成品，图片全内置</p></div>
-      <div class="c"><div class="num">400+<small>项</small></div><p style="margin-top:8px">自动化验收断言</p></div>
+      <div class="c"><div class="num">1.6<small>MB</small></div><p style="margin-top:8px">单文件成品，图片全内置</p></div>
+      <div class="c"><div class="num">1900+<small>项</small></div><p style="margin-top:8px">v30 全量验收断言</p></div>
     </div>
     <div class="grid g2">
       <div class="c"><div class="lb"><span class="dot"></span>技术上做对了什么</div><p>原生 HTML/CSS/JS，<b>零框架零依赖</b>；图片以 data URI 内嵌所以离线可用；数据只存本机 localStorage，<b>不上传不追踪</b>；深浅色双主题 + 手机平板桌面三档响应式。</p></div>
@@ -401,12 +402,12 @@ h2{font-size:40px;line-height:1.22;letter-spacing:-.01em;margin-bottom:8px;font-
   <div class="body">
     <div class="c" style="border-color:#ecd9ff;background:linear-gradient(100deg,#f7f4ff,#fdf9ff);padding:44px 46px">
       <p class="q" style="margin:0 0 20px">设计这个 App，不是为了用 AI 取代老师。</p>
-      <p class="q" style="margin:0 0 20px"><b>AI 负责把复杂概念翻译成孩子能懂的话，<br>老师负责引导孩子去动手使用这些概念。</b></p>
+      <p class="q" style="margin:0 0 20px"><b>产品用规则化的人话解释把复杂概念翻译成孩子能懂的话，<br>老师负责引导孩子去动手使用这些概念。</b></p>
       <p class="q" style="margin:0;color:var(--mut)">工具降低的是认知门槛，不是教师的价值。</p>
     </div>
     <div class="grid g3" style="margin-top:22px">
       <div class="c"><div class="lb"><span class="dot"></span>还没做好的</div><p>词条配图目前仍是彩色矢量风格，未做风格化统一重绘。</p></div>
-      <div class="c"><div class="lb"><span class="dot"></span>下一步</div><p>增加班级数据看板，让老师看到全班普遍卡在哪几个词。</p></div>
+      <div class="c"><div class="lb"><span class="dot"></span>下一步</div><p>先开展真实课堂试教，按教案复盘；再决定是否增加班级数据看板。</p></div>
       <div class="c"><div class="lb"><span class="dot"></span>验证方式</div><p>尚未开展真实课堂试教；下一轮按教案完整实施并复盘，不预设学生反馈。</p></div>
     </div>
   </div>

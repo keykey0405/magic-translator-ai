@@ -1176,12 +1176,12 @@ body[data-tour="1"] .view.on{animation:none}
 .block.explain .cap{color:var(--p2)}
 .block.explain .cap svg{stroke:var(--p2)}
 .block.explain p{background:var(--kidBg);border:1.5px solid var(--kidLine);border-radius:16px;padding:15px 17px;color:var(--kidInk)}
-.block.rigor{position:relative}
-.block.rigor .cap{color:var(--noInk)}
+.block.rigor{position:relative;margin:4px 14px 0;padding:16px 18px 18px;background:var(--rigorBg);border:1.5px solid var(--rigorLine);border-radius:18px}
+.block.rigor .cap{color:var(--noInk);margin-bottom:8px}
 .block.rigor .cap svg{stroke:var(--noInk)}
-.block.rigor p{background:var(--rigorBg);border:1.5px solid var(--rigorLine);border-radius:16px;padding:15px 17px 15px 44px;color:var(--rigorInk);position:relative}
+.block.rigor p{background:transparent;border:0;border-radius:0;padding:0 0 0 27px;color:var(--rigorInk);position:relative}
 .block.rigor p::before{
-  content:"";position:absolute;left:17px;top:22px;width:15px;height:15px;
+  content:"";position:absolute;left:0;top:5px;width:15px;height:15px;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d1364c' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7.6v5.2'/%3E%3Cpath d='M12 16.4h.01'/%3E%3C/svg%3E") no-repeat center/contain;
 }
 :root[data-theme="dark"] .block.rigor p::before{
@@ -1490,6 +1490,7 @@ body[data-tour="1"] .view.on{animation:none}
   .ubar{width:auto;flex:1;max-width:none}
   .shotfig img{max-height:340px}
   .shotblock{padding:16px 17px 0}
+  .block.rigor{margin:4px 0 0;padding:14px 15px 16px}
   .uitem .ulevel{display:none}
   .ulist{padding:12px 15px 16px}
   .ugoal{margin:14px 15px 4px}
@@ -6749,12 +6750,12 @@ var SHOT2 = {
     +     '</div>'
     +   '</div>'
     +   (KID[t.id]?'<div class="block kid"><div class="cap"><svg viewBox="0 0 24 24">'+I.sparkle+'</svg>1. 通俗版</div><p>'+esc(KID[t.id])+'</p></div>':'')
-    +   (KID_NEW[t.id]?'<div class="block explain"><div class="cap"><svg viewBox="0 0 24 24">'+I.bulb+'</svg>2. 建议解释</div><p>'+esc(KID_NEW[t.id])+'</p></div>':'')
+    +   shotBlock(t)
+    +   (KID_NEW[t.id]?'<div class="block explain"><div class="cap"><svg viewBox="0 0 24 24">'+I.bulb+'</svg>2. 准确一点说</div><p>'+esc(KID_NEW[t.id])+'</p></div>':'')
     +   (RIGOR_NEW[t.id]?'<div class="block rigor"><div class="cap"><svg viewBox="0 0 24 24">'+I.target+'</svg>3. 补充</div><p>'+esc(RIGOR_NEW[t.id])+'</p></div>':'')
     +   '<div class="block scene"><div class="cap"><svg viewBox="0 0 24 24">'+I.route+'</svg>4. 课堂上用在哪</div><p>'+esc(t.scene)+'</p></div>'
     +   egBlock(t)
     +   famBlock(t)
-    +   shotBlock(t)
     +   '<div class="tkeys"><div class="cap">相关关键词</div><div class="chips">'
     +     t.keys.map(function(k){return '<span class="chip">'+esc(k)+'</span>';}).join("")
     +   '</div></div>'
@@ -7812,7 +7813,7 @@ var SHOT2 = {
     var t=rvQueue[rvIdx];
     var html='<div class="rvans">'
       + (KID[t.id]?'<div class="block kid"><div class="cap">1. 通俗版</div><p>'+esc(KID[t.id])+'</p></div>':'')
-      + (KID_NEW[t.id]?'<div class="block explain"><div class="cap">2. 建议解释</div><p>'+esc(KID_NEW[t.id])+'</p></div>':'')
+      + (KID_NEW[t.id]?'<div class="block explain"><div class="cap">2. 准确一点说</div><p>'+esc(KID_NEW[t.id])+'</p></div>':'')
       + (RIGOR_NEW[t.id]?'<div class="block rigor"><div class="cap">3. 补充</div><p>'+esc(RIGOR_NEW[t.id])+'</p></div>':'')
       + '</div>';
     html+='<div class="rvnext"><button class="btn ghost" id="rvSkipNext" type="button">看完整解释</button></div>';

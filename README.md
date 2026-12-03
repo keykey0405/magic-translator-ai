@@ -8,7 +8,8 @@
 | | |
 |---|---|
 | **在线体验** | https://ai-term-learning.app.workbuddy.host/?sharecode=3GTT7UDUGA |
-| **版本演变史** | https://ai-term-learning.app.workbuddy.host/history/?sharecode=3GTT7UDUGA （30 个版本，其中 20 个可点开回溯） |
+| **版本演变史** | https://ai-term-learning.app.workbuddy.host/history/?sharecode=3GTT7UDUGA （30 个正式版本，其中 20 个可点开回溯） |
+| **当前状态** | 本地交付为 v30 / build 19；两条在线站点仍为 v29 / build 18，v30 尚未发布 |
 | **形态** | 单文件网页应用（一个 `.html` 双击即开，零安装、零依赖） |
 | **适用** | 小学高年级 · 初中信息科技课 / AI 社团 / 家庭教育 |
 | **词条量** | 186 条（联网时自动合并线上词库为 187 条） |
@@ -59,7 +60,7 @@
 打开 → https://ai-term-learning.app.workbuddy.host/?sharecode=3GTT7UDUGA → 直接玩。
 
 ### 本地离线用
-1. 下载 `app/AI魔法翻译官-App.html`（约 1.4 MB）
+1. 下载 `app/AI魔法翻译官-App.html`（约 1.9 MB）
 2. 双击，用任意现代浏览器（Chrome / Edge / Safari）打开
 3. **不需要联网、不需要安装、不需要服务器**——图片和资源全部内嵌在这一个文件里
 
@@ -84,10 +85,11 @@ AI魔法翻译官/
 │   ├── 04-技术实现说明.md                ← 架构、数据结构、存储、验收机制、已知限制
 │   ├── 05-验收报告.md                   ← 质量验收矩阵与版本迭代里程碑
 │   ├── 06-交付清单.md                   ← 成品、教案、PPT、任务单与文档索引
-│   ├── 版本演变.html                    ← 29 版演进史（可直接打开，图片已内联）
+│   ├── 版本演变.html                    ← 30 个正式版本 + 1 个起点节点
 │   └── versions/                       ← 20 个可点开交互的历史快照
 ├── slides/
-│   └── 教学PPT.html                    ← 15 页汇报/上课幻灯片（方向键翻页，按 F 全屏）
+│   ├── 教学PPT.pptx                     ← 15 页标准 PowerPoint，文字与图形可编辑
+│   └── 教学PPT.html                    ← 15 页网页幻灯片（方向键翻页，按 F 全屏）
 ├── data/
 │   └── terms.json                      ← 词条数据源（187 条）
 ├── extras/
@@ -95,7 +97,7 @@ AI魔法翻译官/
 └── screenshot/                         ← 17 张真实渲染界面截图（见该目录下 README.md）
 ```
 
-**给评审老师的最短路径**：在线链接 → `docs/03-项目说明.md` → `slides/教学PPT.html` → 手机上打开 `app/` 里的 HTML 试玩。
+**给评审老师的最短路径**：`slides/教学PPT.pptx` → `docs/03-项目说明.md` → 手机上打开 `app/` 里的 HTML 试玩。在线链接当前仍是 v29，不是 v30。
 
 ---
 
@@ -179,3 +181,5 @@ https://ai-term-learning.app.workbuddy.host/history/?sharecode=3GTT7UDUGA
 ## 十、使用说明
 
 本项目为信息技术教育类课程作业，代码与教学内容可自由学习、参考与非商业使用，转载请注明出处。词条解释内容经过人工校对，如有疏漏欢迎指正。
+
+**授权说明**：仓库暂未添加标准开源许可证；上述说明不等于授予再分发、商用或修改后发布的权利。如需这些权利，请先取得作者许可。

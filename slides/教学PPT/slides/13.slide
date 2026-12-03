@@ -1,0 +1,13 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>12 · 它是怎么做出来的</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>从一个想法到能上课，中间是 30 个正式版本</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>另有 1 个项目起点节点；20 个版本保留了可点开的交互快照。</Text>
+  <Box style={{flexDirection:'row',gap:24,height:260,marginBottom:24}}>
+    <Box style={{flex:1,padding:24,background:'#EEF2FF',borderRadius:16}}><Text style={{fontSize:64,fontWeight:'bold',color:'#5A6BFF',lineHeight:1.1}}>187</Text><Text style={{fontSize:17,color:'#6B7486',marginTop:12}}>条在线词条</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.5,marginTop:16}}>覆盖四单元，离线内置 186 条</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#F3F0FF',borderRadius:16}}><Text style={{fontSize:64,fontWeight:'bold',color:'#8B5CF6',lineHeight:1.1}}>30</Text><Text style={{fontSize:17,color:'#6B7486',marginTop:12}}>个正式版本</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.5,marginTop:16}}>每次关键改动都留下快照</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:64,fontWeight:'bold',color:'#1A1D24',lineHeight:1.1}}>1.9</Text><Text style={{fontSize:17,color:'#6B7486',marginTop:12}}>MB 单文件成品</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.5,marginTop:16}}>图片、文案、音效全部内嵌</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#F6FDFA',borderRadius:16}}><Text style={{fontSize:56,fontWeight:'bold',color:'#087A5C',lineHeight:1.1}}>400+</Text><Text style={{fontSize:17,color:'#6B7486',marginTop:12}}>项自动化断言</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.5,marginTop:16}}>防止改一处、坏一片</Text></Box>
+  </Box>
+  <Box style={{flexDirection:'row',gap:24}}><Box style={{flex:1}}><Text style={{fontSize:20,fontWeight:'bold',color:'#1A1D24',marginBottom:10}}>技术选择</Text><Text style={{fontSize:17,color:'#41485A',lineHeight:1.55}}>原生 HTML / CSS / JS，零框架；学习数据只存本机，不上传。</Text></Box><Box style={{flex:1}}><Text style={{fontSize:20,fontWeight:'bold',color:'#1A1D24',marginBottom:10}}>踩过的坑</Text><Text style={{fontSize:17,color:'#41485A',lineHeight:1.55}}>平滑滚动让导览量到旧坐标；跨元素框选漏了横向。都靠定位数据排查。</Text></Box></Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>13 / 15</Text>
+</Slide>

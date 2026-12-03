@@ -1,0 +1,11 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:20}}>13 · 我们的反思</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24',marginBottom:28}}>我们理解的“人机协同”</Text>
+  <Box style={{padding:32,background:'#F3F0FF',borderRadius:16,marginBottom:24}}><Text style={{fontSize:26,color:'#1A1D24',lineHeight:1.55}}>AI 负责把复杂概念翻译成孩子能懂的话，<br/>老师负责引导孩子去动手使用这些概念。</Text><Text style={{fontSize:19,color:'#6B7486',marginTop:16}}>工具降低的是认知门槛，不是教师的价值。</Text></Box>
+  <Box style={{flexDirection:'row',gap:24,height:220}}>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>还没做好的</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>配图风格还未完全统一；自动化验收脚本尚未随仓库分发。</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>下一步</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>真实课堂试教，按教案复盘；再决定是否做班级数据看板。</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFF8EC',border:'1px solid #F2D8A8',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>验证状态</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>目前完成的是产品与技术验收，尚无真实课堂使用记录，不编造学生反馈。</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>14 / 15</Text>
+</Slide>

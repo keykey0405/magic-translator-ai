@@ -1,0 +1,11 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>02 · 核心教学理念</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>所以，它不是词典</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>同一个知识有两种教法，我们选了右边那种。</Text>
+  <Box style={{flexDirection:'row',gap:24,height:360}}>
+    <Box style={{flex:1,padding:32,background:'#FFF7F8',border:'1px solid #FAD9DD',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#B74358',marginBottom:24}}>传统做法：名词表 + 背诵</Text><Text style={{fontSize:20,color:'#41485A',lineHeight:1.65}}>LLM：大语言模型（Large Language Model），一类基于海量文本训练的深度学习模型……</Text><Text style={{fontSize:18,color:'#6B7486',lineHeight:1.6,marginTop:24}}>结果：学生抄完就忘，第二天全还给老师。</Text></Box>
+    <Box style={{width:48,justifyContent:'center',alignItems:'center'}}><Text style={{fontSize:28,fontWeight:'bold',color:'#6B7486'}}>→</Text></Box>
+    <Box style={{flex:1,padding:32,background:'#F6FDFA',border:'1px solid #CFEEE2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#087A5C',marginBottom:24}}>我们的做法：翻译 + 场景</Text><Text style={{fontSize:20,color:'#41485A',lineHeight:1.65}}>LLM：读过海量文字、特别会“接话”的超级大脑。</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:20}}>再问：你想让 AI 帮你续写作文梗概，该用它的哪项本事？</Text><Text style={{fontSize:20,fontWeight:'bold',color:'#087A5C',marginTop:20}}>记住的标准不是会背，是能用。</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>03 / 15</Text>
+</Slide>

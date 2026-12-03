@@ -1,0 +1,10 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>07 · 板块四</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>场景配对：从“知道是什么”到“知道用在哪”</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>每局随机 10 题。答错后才显示原因，错题比蒙对的题更值得讨论。</Text>
+  <Box style={{flexDirection:'row',gap:32,height:430}}>
+    <Box style={{flex:1.2,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:18}}><Text style={{fontSize:20,fontWeight:'bold',color:'#1A1D24',lineHeight:1.55,marginBottom:20}}>场景：我想让 AI 根据我们班的教材回答恐龙问题，尽量别瞎编。</Text><Box style={{padding:'12px 16px',border:'1px solid #E6E9F2',borderRadius:12,marginBottom:10}}><Text style={{fontSize:18,color:'#41485A'}}>A. 插件</Text></Box><Box style={{padding:'12px 16px',background:'#E9FBF3',border:'1px solid #34D399',borderRadius:12,marginBottom:10}}><Text style={{fontSize:18,fontWeight:'bold',color:'#087A5C'}}>B. 知识库（更贴近题意）</Text></Box><Box style={{padding:'12px 16px',border:'1px solid #E6E9F2',borderRadius:12,marginBottom:16}}><Text style={{fontSize:18,color:'#41485A'}}>C. 提示词</Text></Box><Box style={{padding:16,background:'#F6FDFA',borderRadius:12}}><Text style={{fontSize:17,color:'#087A5C',lineHeight:1.55}}>知识库提供专属参考资料；RAG 负责检索后生成。两者相关，但不是同一个概念。</Text></Box></Box>
+    <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>设计要点</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.7}}>· 题面是真实场景，不是名词解释<br/>· 每局随机抽题，可反复练习<br/>· 答错说明为什么错<br/>· 结算页回看错题，对接复盘<br/>· 可当作 5 分钟课堂小测验</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>08 / 15</Text>
+</Slide>

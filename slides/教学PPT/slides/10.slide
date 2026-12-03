@@ -1,0 +1,10 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>09 · 藏在后面的两件事</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>它不只好看，还真的会“盯着你复习”</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>这是把这个 App 和静态词表区分开的关键。</Text>
+  <Box style={{flexDirection:'row',gap:24,height:370}}>
+    <Box style={{flex:1,padding:32,background:'#F3F0FF',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#6E44C9',marginBottom:20}}>记忆曲线复习</Text><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',lineHeight:1.5,marginBottom:16}}>每天首页挑出今天该复习的词。</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>学生自评「记得 / 有点模糊 / 忘了」，系统据此推后下次出现时间。答得好就拉长间隔，答得差第二天再来。</Text><Text style={{fontSize:17,color:'#6B7486',marginTop:20}}>这是简化的间隔重复策略，不是严格医学模型。</Text></Box>
+    <Box style={{flex:1,padding:32,background:'#F6FDFA',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#087A5C',marginBottom:20}}>10 步使用导览</Text><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',lineHeight:1.5,marginBottom:16}}>第一次打开，自动带一遍。</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>每一步把对应区域高亮出来，配一句话说明。手机上、电脑上、深浅色下都验证过定位。</Text><Text style={{fontSize:17,color:'#6B7486',marginTop:20}}>覆盖六个板块，减少老师讲解操作的时间。</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>10 / 15</Text>
+</Slide>

@@ -1,0 +1,13 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>01 · 我们发现了什么</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24',lineHeight:1.25}}>中小学 AI 课最大的难点，不是算法，是“名词天书”</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:28}}>先把课堂上的困难列清楚，再决定产品该做什么。</Text>
+  <Box style={{flexDirection:'row',gap:16,marginBottom:24}}>
+    <Box style={{flex:1,height:220,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>概念太抽象</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>定义套定义，学生听完只会念，说不出它到底能干嘛。</Text></Box>
+    <Box style={{flex:1,height:220,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>英文缩写太多</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>AI / AGI / Agent 长得像，记不住，也分不清。</Text></Box>
+    <Box style={{flex:1,height:220,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>不知道用在哪</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>背完定义，还是不知道什么场合该提这个词。</Text></Box>
+    <Box style={{flex:1,height:220,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>老师不好讲</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>缺一条能带全班往前走的主线，备课成本高。</Text></Box>
+  </Box>
+  <Box style={{padding:24,background:'#EEF2FF',borderRadius:16}}><Text style={{fontSize:22,color:'#1A1D24',lineHeight:1.55}}>学生不是学不会，是没兴趣。兴趣的开关，往往是“这个词跟我有什么关系”。</Text></Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>02 / 15</Text>
+</Slide>

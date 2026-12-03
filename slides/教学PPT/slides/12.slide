@@ -1,0 +1,18 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>11 · 课堂怎么用</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>一节 45 分钟的课上，它计划出现在六个环节</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:28}}>配套教案与可打印导学案已提供；以下为教学设计，尚未开展真实课堂验证。</Text>
+  <Box style={{flexDirection:'row',gap:8,height:130,marginBottom:24}}>
+    <Box style={{flex:1,padding:16,background:'#5A6BFF',borderRadius:10}}><Text style={{fontSize:24,fontWeight:'bold',color:'#FFFFFF',marginBottom:8}}>5′</Text><Text style={{fontSize:17,color:'#FFFFFF',lineHeight:1.45}}>情境导入</Text></Box>
+    <Box style={{flex:1,padding:16,background:'#6877FF',borderRadius:10}}><Text style={{fontSize:24,fontWeight:'bold',color:'#FFFFFF',marginBottom:8}}>12′</Text><Text style={{fontSize:17,color:'#FFFFFF',lineHeight:1.45}}>抽卡认词</Text></Box>
+    <Box style={{flex:1,padding:16,background:'#7B69F4',borderRadius:10}}><Text style={{fontSize:24,fontWeight:'bold',color:'#FFFFFF',marginBottom:8}}>8′</Text><Text style={{fontSize:17,color:'#FFFFFF',lineHeight:1.45}}>画包含关系</Text></Box>
+    <Box style={{flex:1,padding:16,background:'#8B5CF6',borderRadius:10}}><Text style={{fontSize:24,fontWeight:'bold',color:'#FFFFFF',marginBottom:8}}>12′</Text><Text style={{fontSize:17,color:'#FFFFFF',lineHeight:1.45}}>场景配对</Text></Box>
+    <Box style={{flex:1,padding:16,background:'#A663E5',borderRadius:10}}><Text style={{fontSize:24,fontWeight:'bold',color:'#FFFFFF',marginBottom:8}}>5′</Text><Text style={{fontSize:17,color:'#FFFFFF',lineHeight:1.45}}>互评量表</Text></Box>
+    <Box style={{flex:1,padding:16,background:'#BA76DA',borderRadius:10}}><Text style={{fontSize:24,fontWeight:'bold',color:'#FFFFFF',marginBottom:8}}>3′</Text><Text style={{fontSize:17,color:'#FFFFFF',lineHeight:1.45}}>小结作业</Text></Box>
+  </Box>
+  <Box style={{flexDirection:'row',gap:24,height:210}}>
+    <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>课前准备</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.6}}>把访问链接做成二维码；每台设备提前打开一次。断网也能用，App 是可离线运行的单文件。</Text></Box>
+    <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>评价怎么落地</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.6}}>配对题得分 + 任务单互评 + 教师观察复述。三项共同构成评价证据，不只看分数。</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>12 / 15</Text>
+</Slide>

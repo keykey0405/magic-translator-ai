@@ -1,0 +1,10 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei',justifyContent:'center'}}>
+  <Text style={{fontSize:16,fontWeight:'bold',color:'#5A6BFF',marginBottom:24}}>Thanks</Text>
+  <Text style={{fontSize:56,fontWeight:'bold',color:'#1A1D24',lineHeight:1.25,marginBottom:32}}>谢谢老师，<br/>欢迎现在就抽一张试试</Text>
+  <Box style={{flexDirection:'row',gap:12,flexWrap:'wrap',marginBottom:28}}>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>在线体验：见 README 首行完整链接</Text></Box>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>版本演变：见 README 首行完整链接</Text></Box>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>源码与教案：本项目 GitHub 仓库</Text></Box>
+  </Box>
+  <Text style={{fontSize:17,color:'#6B7486',lineHeight:1.6}}>Docs 目录：完整教案 · 学生导学案 · 项目说明 · 技术实现 · 验收报告 · 交付清单</Text>
+</Slide>

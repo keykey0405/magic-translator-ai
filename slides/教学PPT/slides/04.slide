@@ -1,0 +1,16 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>03 · 产品总览</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>六个板块，一条主线</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:28}}>从“不想学”到“会用”，每一步都有对应的入口。</Text>
+  <Box style={{flexDirection:'row',gap:16,height:190,marginBottom:16}}>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:12}}>名词卡池</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.55}}>先引起兴趣。摇一摇抽一张，一句话讲清一个词。</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:12}}>学习主线</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.55}}>给一条路。四个单元 186 词，联网合并后 187 词。</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:12}}>名词翻译机</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.55}}>解决“是什么”。输入名词，给人话解释和真实场景。</Text></Box>
+  </Box>
+  <Box style={{flexDirection:'row',gap:16,height:190}}>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:12}}>场景配对</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.55}}>解决“用在哪”。给真实场景，选该用的名词。</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:12}}>名词图鉴</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.55}}>随时可查。分类、等级、关键词检索，收藏和进度。</Text></Box>
+    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:12}}>动手做</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.55}}>把概念做出来。十四件任务，含做法、答案和打卡。</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>04 / 15</Text>
+</Slide>

@@ -1,0 +1,15 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>04 · 板块一</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>首页名词卡池：把名词变成值得抽的一张卡</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>每个词条都配了属于自己的卡通形象，配一句“人话”解释。</Text>
+  <Box style={{flexDirection:'row',gap:32,height:380}}>
+    <Box style={{flex:1.15,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:18}}>
+      <Box style={{flexDirection:'row',gap:8,marginBottom:28}}><Box style={{width:10,height:10,borderRadius:5,background:'#FF6058'}}/><Box style={{width:10,height:10,borderRadius:5,background:'#FFBD2E'}}/><Box style={{width:10,height:10,borderRadius:5,background:'#28CA42'}}/></Box>
+      <Box style={{flexDirection:'row',gap:20,alignItems:'center',marginBottom:24}}><Box style={{width:96,height:96,borderRadius:22,background:'#EEF2FF',justifyContent:'center',alignItems:'center'}}><Text style={{fontSize:40,fontWeight:'bold',color:'#5A6BFF'}}>词</Text></Box><Box><Text style={{fontSize:26,fontWeight:'bold',color:'#1A1D24',marginBottom:8}}>大语言模型</Text><Text style={{fontSize:16,color:'#6B7486'}}>LLM · 入门</Text></Box></Box>
+      <Box style={{height:10,background:'#EEF1F8',borderRadius:5,marginBottom:12}}/><Box style={{width:'76%',height:10,background:'#EEF1F8',borderRadius:5,marginBottom:28}}/>
+      <Box style={{padding:'10px 18px',background:'#5A6BFF',borderRadius:20,alignSelf:'flex-start'}}><Text style={{fontSize:16,color:'#FFFFFF'}}>摇一摇，抽一张</Text></Box>
+    </Box>
+    <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>为什么做成“抽卡”</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>· 随机性制造期待感，比列表更愿意点开</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:12}}>· 一次只看一个词，降低认知负荷</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:12}}>· 支持自动轮播，适合课间大屏</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:12}}>· 标记“学会了”，进入记忆复习队列</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>05 / 15</Text>
+</Slide>

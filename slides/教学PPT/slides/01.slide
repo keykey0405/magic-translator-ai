@@ -1,0 +1,13 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei',justifyContent:'center'}}>
+  <Text style={{fontSize:16,fontWeight:'bold',color:'#5A6BFF',marginBottom:24}}>中小学 AI 名词通识学习工具 · 项目汇报</Text>
+  <Text style={{fontSize:64,fontWeight:'bold',color:'#1A1D24',lineHeight:1.15,marginBottom:12}}>《AI 魔法翻译官》</Text>
+  <Text style={{fontSize:56,fontWeight:'bold',color:'#5A6BFF',lineHeight:1.2,marginBottom:24}}>把 AI 名词翻译成人话</Text>
+  <Text style={{fontSize:22,color:'#41485A',lineHeight:1.6,maxWidth:980,marginBottom:32}}>不是一本词典，而是一个「名词翻译机 + 场景模拟器」：先让孩子听懂，再让他知道该用在哪。</Text>
+  <Box style={{flexDirection:'row',gap:12,flexWrap:'wrap'}}>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>平台：WorkBuddy</Text></Box>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>形态：单文件网页 · 双击即开</Text></Box>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>面向：小学高年级 · 初中</Text></Box>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>词条：本地 186 · 联网 187</Text></Box>
+  </Box>
+  <Text style={{fontSize:15,color:'#6B7486',marginTop:32}}>在线体验：完整链接见仓库 README（需带分享码）</Text>
+</Slide>

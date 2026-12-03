@@ -1,0 +1,15 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>06 · 板块三</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>名词翻译机：把“RAG”讲成一句人话</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>输入英文或中文，先给通俗版，再补准确边界，最后落到课堂与生活。</Text>
+  <Box style={{flexDirection:'row',gap:32,height:400}}>
+    <Box style={{flex:1.1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:18}}>
+      <Box style={{padding:'14px 18px',background:'#EEF2FF',borderRadius:14,marginBottom:16,alignSelf:'flex-start'}}><Text style={{fontSize:18,color:'#41485A'}}>老师，RAG 是什么？</Text></Box>
+      <Box style={{padding:'14px 18px',background:'#5A6BFF',borderRadius:14,marginBottom:16,alignSelf:'flex-end'}}><Text style={{fontSize:18,color:'#FFFFFF',lineHeight:1.55}}>让 AI 先查资料再开口。好比写作文前先去图书馆翻书，而不是凭记忆硬编。</Text></Box>
+      <Box style={{padding:'14px 18px',background:'#EEF2FF',borderRadius:14,marginBottom:16,alignSelf:'flex-start'}}><Text style={{fontSize:18,color:'#41485A'}}>听起来像知识库？</Text></Box>
+      <Box style={{padding:'14px 18px',background:'#5A6BFF',borderRadius:14,alignSelf:'flex-end'}}><Text style={{fontSize:18,color:'#FFFFFF',lineHeight:1.55}}>知识库是那排书架；RAG 是“先去书架查、查完再动笔”这套动作。</Text></Box>
+    </Box>
+    <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>v29 起固定分栏</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.75}}>1. 通俗版（配图紧跟其后）<br/>2. 准确一点说<br/>3. 补充：容易误解的地方<br/>4. 课堂上用在哪<br/>5. 生活例子<br/>6. 名词一家（仅 4 个模型类词条）</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>07 / 15</Text>
+</Slide>

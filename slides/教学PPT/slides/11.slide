@@ -1,0 +1,11 @@
+<Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>10 · 为什么这样设计</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>三个教育学的理由</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:32}}>我们尽量让每一个交互，都能说清它是为了什么。</Text>
+  <Box style={{flexDirection:'row',gap:24,height:390}}>
+    <Box style={{flex:1.2,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>① 降低认知负荷</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>一次只呈现一个概念 + 一个比方，避免“定义套定义”。名词卡池一次一张卡，就是这个道理。</Text><Text style={{fontSize:17,color:'#5A6BFF',marginTop:24}}>对应：抽卡、翻译机</Text></Box>
+    <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>② 情境学习</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>知识在它被使用的情境里才记得住。每个名词都配真实场景，最后再到配对题里“反过来选”。</Text><Text style={{fontSize:17,color:'#5A6BFF',marginTop:24}}>对应：翻译机举例、场景配对</Text></Box>
+    <Box style={{flex:0.9,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>③ 间隔重复</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>遗忘先快后慢。与其考前突击，不如在快忘的时候刚好再出现一次。</Text><Text style={{fontSize:17,color:'#5A6BFF',marginTop:24}}>对应：今日复习、掌握度</Text></Box>
+  </Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>11 / 15</Text>
+</Slide>

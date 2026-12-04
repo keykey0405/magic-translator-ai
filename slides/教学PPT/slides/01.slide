@@ -8,7 +8,7 @@
     <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>运行：离线规则式网页</Text></Box>
     <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>形态：单文件网页 · 双击即开</Text></Box>
     <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>面向：中小学 AI 初学者</Text></Box>
-    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>词条：本地 186 · 联网 187</Text></Box>
+    <Box style={{padding:'10px 18px',background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:20}}><Text style={{fontSize:16,color:'#41485A'}}>词条：187 条 · 离线与联网一致</Text></Box>
   </Box>
   <Text style={{fontSize:15,color:'#6B7486',marginTop:32}}>在线体验：完整链接见仓库 README（需带分享码）</Text>
 </Slide>

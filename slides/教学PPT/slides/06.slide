@@ -9,5 +9,5 @@
     <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:16,fontWeight:'bold',color:'#A86508',marginBottom:16}}>第四单元</Text><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',lineHeight:1.4}}>它是在哪里造出来的</Text><Text style={{fontSize:18,color:'#6B7486',marginTop:16,marginBottom:12}}>75 词 · 安全与伦理</Text><Box style={{height:8,background:'#EEF1F8',borderRadius:4}}><Box style={{width:'14%',height:8,background:'#D58A13',borderRadius:4}}/></Box></Box>
   </Box>
   <Box style={{padding:24,background:'#F3F0FF',borderRadius:16}}><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>每单元开头写明学习目标，词条标有入门 / 进阶等级；学到 70% 自动解锁下一单元，既给成就感，也防止跨度太大。</Text></Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>06 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>06 / 16</Text>
 </Slide>

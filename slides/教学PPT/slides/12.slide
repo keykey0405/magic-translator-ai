@@ -14,5 +14,5 @@
     <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>课前准备</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.6}}>把访问链接做成二维码；每台设备提前打开一次。断网也能用，App 是可离线运行的单文件。</Text></Box>
     <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>评价怎么落地</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.6}}>配对题得分 + 任务单互评 + 教师观察复述。三项共同构成评价证据，不只看分数。</Text></Box>
   </Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>12 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>12 / 16</Text>
 </Slide>

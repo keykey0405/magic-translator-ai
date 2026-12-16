@@ -7,5 +7,5 @@
     <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>② 情境学习</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>知识在它被使用的情境里才记得住。每个名词都配真实场景，最后再到配对题里“反过来选”。</Text><Text style={{fontSize:17,color:'#5A6BFF',marginTop:24}}>对应：翻译机举例、场景配对</Text></Box>
     <Box style={{flex:0.9,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:24,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>③ 间隔重复</Text><Text style={{fontSize:19,color:'#41485A',lineHeight:1.65}}>遗忘先快后慢。与其考前突击，不如在快忘的时候刚好再出现一次。</Text><Text style={{fontSize:17,color:'#5A6BFF',marginTop:24}}>对应：今日复习、掌握度</Text></Box>
   </Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>11 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>11 / 16</Text>
 </Slide>

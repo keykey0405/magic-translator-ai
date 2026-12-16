@@ -1,11 +1,13 @@
 <Slide style={{width:1280,height:720,padding:60,background:'#F8FAFF',fontFamily:'Microsoft YaHei'}}>
-  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:20}}>13 · 我们的反思</Text>
-  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24',marginBottom:28}}>我们理解的“人机协同”</Text>
-  <Box style={{padding:32,background:'#F3F0FF',borderRadius:16,marginBottom:24}}><Text style={{fontSize:26,color:'#1A1D24',lineHeight:1.55}}>产品用规则化的人话解释把复杂概念翻译成孩子能懂的话，<br/>老师负责引导孩子去动手使用这些概念。</Text><Text style={{fontSize:19,color:'#6B7486',marginTop:16}}>工具降低的是认知门槛，不是教师的价值。</Text></Box>
-  <Box style={{flexDirection:'row',gap:24,height:220}}>
-    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>还没做好的</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>配图风格还未完全统一；自动化验收脚本尚未随仓库分发。</Text></Box>
-    <Box style={{flex:1,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>下一步</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>真实课堂试教，按教案复盘；再决定是否做班级数据看板。</Text></Box>
-    <Box style={{flex:1,padding:24,background:'#FFF8EC',border:'1px solid #F2D8A8',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>验证状态</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>目前完成的是产品与技术验收，尚无真实课堂使用记录，不编造学生反馈。</Text></Box>
+  <Text style={{fontSize:15,fontWeight:'bold',color:'#5A6BFF',marginBottom:12}}>13 · 提示词是怎么越写越好的</Text>
+  <Text style={{fontSize:36,fontWeight:'bold',color:'#1A1D24'}}>不是会写“高级提示词”，而是把需求说清楚、拆到能验收</Text>
+  <Text style={{fontSize:18,color:'#6B7486',marginTop:12,marginBottom:28}}>下面四步都是实际改过来的：从一句笼统的“帮我做个网页”，到能逐条检查的交付物。</Text>
+  <Box style={{flexDirection:'row',gap:20,height:290,marginBottom:20}}>
+    <Box style={{flex:1,padding:22,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:15,fontWeight:'bold',color:'#8B5CF6',marginBottom:10}}>第一步 · 一开始</Text><Text style={{fontSize:19,fontWeight:'bold',color:'#1A1D24',marginBottom:10}}>“帮我做个学 AI 的网页”</Text><Text style={{fontSize:17,color:'#41485A',lineHeight:1.6}}>每次生成都比较泛，和想象有差距。问题不在工具会不会，而在任务没说清。</Text></Box>
+    <Box style={{flex:1,padding:22,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:15,fontWeight:'bold',color:'#8B5CF6',marginBottom:10}}>第二步 · 学会拆小</Text><Text style={{fontSize:19,fontWeight:'bold',color:'#1A1D24',marginBottom:10}}>一次只说一个板块</Text><Text style={{fontSize:17,color:'#41485A',lineHeight:1.6}}>先做首页卡片，再做搜索，再做练习。每次写清：当前板块、输入是什么、点击后发生什么、哪些不能变。</Text></Box>
+    <Box style={{flex:1,padding:22,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:15,fontWeight:'bold',color:'#8B5CF6',marginBottom:10}}>第三步 · 内容返工</Text><Text style={{fontSize:19,fontWeight:'bold',color:'#1A1D24',marginBottom:10}}>逐组审完 195 个解释</Text><Text style={{fontSize:17,color:'#41485A',lineHeight:1.6}}>老师指出解释太简单、有“AI 味”、比喻生硬。先改五个看效果，再一组组改，最后定成通俗版 / 准确一点说 / 补充分开写。</Text></Box>
+    <Box style={{flex:1,padding:22,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:15,fontWeight:'bold',color:'#087A5C',marginBottom:10}}>第四步 · 定住规则</Text><Text style={{fontSize:19,fontWeight:'bold',color:'#1A1D24',marginBottom:10}}>能验收才算做完</Text><Text style={{fontSize:17,color:'#41485A',lineHeight:1.6}}>语法检查 → 逻辑回归 → 真实浏览器截图。页面能打开不等于功能对，还要测点击、保存、刷新和异常情况。</Text></Box>
   </Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>14 / 15</Text>
+  <Box style={{padding:'18px 24px',background:'#EEF2FF',borderRadius:14}}><Text style={{fontSize:19,color:'#1A1D24',lineHeight:1.5}}>越写越好的关键：<b>把大目标拆成能逐个验收的小步骤，再用检查结果回头修正需求</b>——这套习惯也用在了词库和版本管理上。</Text></Box>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>14 / 16</Text>
 </Slide>

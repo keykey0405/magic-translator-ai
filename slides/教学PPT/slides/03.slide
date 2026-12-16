@@ -7,5 +7,5 @@
     <Box style={{width:48,justifyContent:'center',alignItems:'center'}}><Text style={{fontSize:28,fontWeight:'bold',color:'#6B7486'}}>→</Text></Box>
     <Box style={{flex:1,padding:32,background:'#F6FDFA',border:'1px solid #CFEEE2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#087A5C',marginBottom:24}}>我们的做法：翻译 + 场景</Text><Text style={{fontSize:20,color:'#41485A',lineHeight:1.65}}>LLM：读过海量文字、特别会“接话”的超级大脑。</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:20}}>再问：你想让 AI 帮你续写作文梗概，该用它的哪项本事？</Text><Text style={{fontSize:20,fontWeight:'bold',color:'#087A5C',marginTop:20}}>记住的标准不是会背，是能用。</Text></Box>
   </Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>03 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>03 / 16</Text>
 </Slide>

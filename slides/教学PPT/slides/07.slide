@@ -11,5 +11,5 @@
     </Box>
     <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>v29 起固定分栏</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.75}}>1. 通俗版（配图紧跟其后）<br/>2. 准确一点说<br/>3. 补充：容易误解的地方<br/>4. 课堂上用在哪<br/>5. 生活例子<br/>6. 名词一家（仅 4 个模型类词条）</Text></Box>
   </Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>07 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>07 / 16</Text>
 </Slide>

@@ -11,5 +11,5 @@
     </Box>
     <Box style={{flex:1,padding:28,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:20}}>为什么做成“抽卡”</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>· 随机性制造期待感，比列表更愿意点开</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:12}}>· 一次只看一个词，降低认知负荷</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:12}}>· 支持自动轮播，适合课间大屏</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6,marginTop:12}}>· 标记“学会了”，进入记忆复习队列</Text></Box>
   </Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>05 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>05 / 16</Text>
 </Slide>

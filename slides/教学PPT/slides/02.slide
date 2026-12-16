@@ -9,5 +9,5 @@
     <Box style={{flex:1,height:220,padding:24,background:'#FFFFFF',border:'1px solid #E6E9F2',borderRadius:16}}><Text style={{fontSize:22,fontWeight:'bold',color:'#1A1D24',marginBottom:16}}>老师不好讲</Text><Text style={{fontSize:18,color:'#41485A',lineHeight:1.6}}>缺一条能带全班往前走的主线，备课成本高。</Text></Box>
   </Box>
   <Box style={{padding:24,background:'#EEF2FF',borderRadius:16}}><Text style={{fontSize:22,color:'#1A1D24',lineHeight:1.55}}>对初学者而言，术语门槛常比算法本身更容易造成退缩。先建立“这个词跟我有什么关系”的联系，再进入准确概念。</Text></Box>
-  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>02 / 15</Text>
+  <Text style={{position:'absolute',right:60,bottom:28,fontSize:14,color:'#6B7486'}}>02 / 16</Text>
 </Slide>

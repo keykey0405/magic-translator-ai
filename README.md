@@ -9,12 +9,12 @@
 |---|---|
 | **在线体验** | https://ai-term-learning.app.workbuddy.host/?sharecode=3GTT7UDUGA |
 | **版本演变史** | https://ai-term-learning.app.workbuddy.host/history/?sharecode=3GTT7UDUGA （32 个正式版本，其中 22 个可点开回溯） |
-| **当前状态** | v32 / build 21；GitHub、对外网站与自留站均已同步 |
+| **当前状态** | v32 / build 21；GitHub 与在线站点均已同步 |
 | **形态** | 单文件网页应用（一个 `.html` 双击即开，零安装、零依赖） |
 | **适用** | 中小学 AI 初学者；主要用于课后自主学习，也可作为课堂辅助工具 |
 | **词条量** | 195 条，已全部内嵌；离线与联网一致 |
 
-> 提示：上面两条链接请**整条复制**到浏览器，`?sharecode=...` 这一段不能省，只填域名会提示「链接不完整」。
+> 提示：上面链接请**整条复制**到浏览器，`?sharecode=...` 这一段不能省，只填域名会提示「链接不完整」。
 
 ---
 
@@ -98,7 +98,7 @@ AI魔法翻译官/
 └── screenshot/                         ← 17 张真实渲染界面截图（见该目录下 README.md）
 ```
 
-**给评审老师的最短路径**：`slides/教学PPT/教学PPT.pptx` → `docs/03-项目说明.md` → 手机上打开 `app/` 里的 HTML 试玩。GitHub 与两条在线站点均已更新到 v32，可任选一条完整链接体验。
+**给评审老师的最短路径**：`slides/教学PPT/教学PPT.pptx` → `docs/03-项目说明.md` → 手机上打开 `app/` 里的 HTML 试玩。GitHub 与在线站点均已更新到 v32，打开上面任一完整链接即可体验。
 
 ---
 
